@@ -262,6 +262,7 @@ Long list of geospatial analysis tools. Geospatial analysis, or just spatial ana
 
 ## Lidar
 
+* [argus-survey](https://github.com/smk762/argus-survey) - Point-cloud deliverables for land surveyors (QA, ground classification, DTM/DSM, contours, volumes, ASPRS accuracy) built on PDAL, GDAL and PROJ, with every datum and command recorded.
 * [CloudCompare](https://www.danielgm.net/cc/) - 3D point cloud processing software.
 * [DielmoOpenLidar](http://www.dielmo.com/eng/ficha-tecnologia-software.php?prod=21) - Open source software based in gvSIG for the management of LiDAR data.
 * [displaz](https://github.com/c42f/displaz) - A hackable lidar viewer.
@@ -890,6 +891,7 @@ with GNSS (global navigation satellite system).
 * [Alpha Shape Toolbox](https://github.com/bellockk/alphashape) - Toolbox for constructing alpha shapes.
 * [AnaFlow](https://github.com/GeoStat-Framework/AnaFlow) - A python-package containing analytical solutions for the groundwater flow equation.
 * [ArcGIS Python API](https://developers.arcgis.com/python/) - ArcGIS API for Python is a Python library for working with maps and geospatial data, powered by web GIS.
+* [argus-atlas](https://github.com/smk762/argus-atlas) - Bakes georeferenced fantasy-map overlay tiles from real terrain: GDAL control rasters from a DEM, restyled by a diffusion model with a cartography LoRA, written back to GeoTIFF and PMTiles.
 * [autoRIFT](https://github.com/nasa-jpl/autoRIFT) - Python module of a fast and intelligent algorithm for finding the pixel displacement between two images.
 * [Azure Planetary Computer](https://pypi.org/project/azure-planetarycomputer/1.0.0/) - Provides programmatic access to Microsoft Planetary Computer Pro, a geospatial data management service built on Azure's hyperscale infrastructure.
 * [Cartopy](http://scitools.org.uk/cartopy/) - A library providing cartographic tools for python for plotting spatial data.
