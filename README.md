@@ -263,6 +263,7 @@ Long list of geospatial analysis tools. Geospatial analysis, or just spatial ana
 ## Lidar
 
 * [CloudCompare](https://www.danielgm.net/cc/) - 3D point cloud processing software.
+* [copc-tileset-provider](https://github.com/kunyoungparkk/COPCTilesetProvider) - Streams COPC point clouds into CesiumJS over HTTP Range requests, with no conversion to 3D Tiles beforehand.
 * [DielmoOpenLidar](http://www.dielmo.com/eng/ficha-tecnologia-software.php?prod=21) - Open source software based in gvSIG for the management of LiDAR data.
 * [displaz](https://github.com/c42f/displaz) - A hackable lidar viewer.
 * [Entwine](https://github.com/connormanning/entwine) - Point cloud indexing for massive datasets.
