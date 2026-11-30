@@ -1691,6 +1691,7 @@ for geospatial and tabular data.
 * [Sentinel 2 AWS](https://registry.opendata.aws/sentinel-2/) - Sentinel 2 data on Amazon S3.
 * [Sunshine Atlas](https://sunshineatlas.com/data/) - Open dataset (CC BY 4.0, DOI) of monthly sunshine hours, temperature, rainfall and sea-surface-temperature climate normals for 3,833 destinations worldwide; interactive globe, mirrored on GitHub, Zenodo, Hugging Face and Kaggle.
 * [TZ Timezone Shapefiles](http://efele.net/maps/tz/world/) - Polygon boundaries of world timezones.
+* [US Private Wells by County](https://github.com/privatewell/us-private-wells-by-county) - County statistics (joinable on county FIPS code) from 6.8 million household well records in official state databases for 39 US states: depth percentiles, static water level, yield and measured groundwater quality. CC BY 4.0.
 * [USGS Earth Explorer](http://earthexplorer.usgs.gov/) - Provides online search,metadata export, and data download for earth science data from the archives of the USGS.
 * [World Atlas TopoJSON](https://github.com/topojson/world-atlas) - Natural Earth's vector data as TopoJSON.
 * [World Bank](https://www.unccd.int/resources/knowledge-sharing-system/world-banks-open-data) - Free access to global development data.
