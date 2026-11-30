@@ -1573,6 +1573,7 @@ with GNSS (global navigation satellite system).
 * [geoplot](https://github.com/ResidentMario/geoplot) -  High-level Python geospatial plotting library. It's an extension to cartopy and matplotlib which makes mapping easy.
 * [GeoViews](https://github.com/holoviz/geoviews) - GeoViews is a Python library that makes it easy to explore and visualize any data that includes geographic locations.
 * [Go Cart](https://github.com/Flow-Based-Cartograms/go_cart) - Fast cartogram generator written in C.
+* [Kepler Geospatial Maps for Grafana](https://github.com/ubica-ecuador/keplergl-grafana-panel) - Grafana panel plugin that runs kepler.gl on any Grafana data source: trips, origin-destination flows, H3 and cloud-native rasters (COG, PMTiles, Zarr) driven by the dashboard's time range.
 * [Kongsberg Geospatial's TerraLens SDK](https://www.kongsberggeospatial.com/products/terralens) - SDK designed for easy project integration and quick implementation in virtually any development environment. TerraLens provides real-time 2D and 3D mapping with powerful data visualization tools.
 * [Kosmtik](https://github.com/kosmtik/kosmtik) - Very lite but extendable mapping framework to create Mapnik ready maps with OpenStreetMap data (and more).
 * [lonboard](https://github.com/developmentseed/lonboard) - Fast, interactive geospatial data visualization in Jupyter.
@@ -1580,6 +1581,7 @@ with GNSS (global navigation satellite system).
 * [mplleaflet](https://github.com/jwass/mplleaflet) - Easily convert matplotlib plots from Python into interactive Leaflet web maps.
 * [openFrameworks](http://openframeworks.cc/) - openFrameworks is an open source C++ toolkit for creative coding.
 * [P5.js](https://p5js.org/) - Javascript library that starts with the original goal of Processing.
+* [Pacha](https://github.com/ubica-ecuador/pacha) - Open spatio-temporal stack for Grafana in one Docker Compose command: kepler.gl map panels, DuckDB on the server and in the browser, TiTiler for COG and Zarr.
 * [Peak map](https://github.com/anvaka/peak-map) - Allows you to visualize elevation of any area on the map with filled area charts.
 * [PlotJuggler](https://github.com/PlotJuggler/PlotJuggler) - PlotJuggler is a tool to visualize time series that is fast, powerful and intuitive.
 * [PostGIS Preview](https://github.com/NYCPlanning/labs-postgis-preview) - A lightweight node api and frontend for quickly previewing PostGIS queries.
