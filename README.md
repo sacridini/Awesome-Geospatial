@@ -1617,6 +1617,7 @@ with GNSS (global navigation satellite system).
 * [gisweep](https://github.com/enisgetmez/gisweep) - GIS vulnerability scanner for ArcGIS REST, OGC (WMS/WFS), and embedded web maps. Audits anonymous write capabilities, exposed admin endpoints, PII fields in feature schemas, and outdated server / client-side libraries; every finding is mapped to KVKK / GDPR articles. Active-mode probes are gated behind explicit opt-in.
 * [GISWATER](https://www.giswater.org/?lang=en) - Open-source software for water cycle management (water supply and urban drainage).
 * [GrADS](https://github.com/j-m-adams/GrADS) - The Grid Analysis and Display System (GrADS) is an interactive desktop tool that is used for easy access, manipulation, and visualization of earth science data.
+* [Greenland vs Africa on Mercator](https://artigram.cafeboon.com/p/cajisrh) - Browser page that shows Mercator area distortion: drag any of 249 countries north or south and compare its drawn size with its real size.
 * [imscript](https://github.com/mnhrdt/imscript) - A collection of small and standalone utilities for image processing.
 * [Kart](https://kartproject.org/) - Distributed version-control
 for geospatial and tabular data.
