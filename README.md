@@ -1707,6 +1707,7 @@ for geospatial and tabular data.
 * [GeoParquet](https://github.com/opengeospatial/geoparquet) - Specification for storing geospatial vector data (point, line, polygon) in Parquet.
 * [Geopython](https://github.com/urschrei/Geopython) - Notebooks and libraries for spatial/geo Python explorations.
 * [GIGS](https://gigs.iogp.org/) - GIGS comprises qualitative test series checklists and quantitative test dataset files.
+* [Hallar IMDF Validation Guide](https://hallar.fi/guides/fix-imdf-validation-errors) - Practical engineering walkthrough for fixing OGC IMDF (Indoor Mapping Data Format) validation errors in real indoor map datasets.
 * [IndexDatabase](http://www.indexdatabase.de/) - A database for remote sensing indices.
 * [Kalmix GNSS Handbook](https://www.kalmixtech.com/blogs/blog/tagged/gnss-handbook) - Free engineering articles on GNSS fundamentals, signal bands, RTCM/NTRIP corrections, NMEA and coordinate systems.
 * [LOLManuscriptMonday](https://github.com/ladiesoflandsat/LOLManuscriptMonday) - Hold the links to the Ladies of Landsat Manuscript Monday series.
