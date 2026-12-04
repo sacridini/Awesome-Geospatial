@@ -1659,6 +1659,7 @@ for geospatial and tabular data.
 * [AIforEarthDataSets](https://github.com/microsoft/AIforEarthDataSets) - Notebooks and documentation for AI-for-Earth-managed datasets on Azure Open Datasets.
 * [ArcGIS Hub](https://hub.arcgis.com/) - Over 380,000 open datasets.
 * [ASTER Data](https://terra.nasa.gov/data/aster-data) - Download ASTER data.
+* [Audiala Places](https://github.com/audiala/open-data) - Curated CC BY 4.0 geospatial dataset (GeoJSON & CSV, [Zenodo DOI](https://doi.org/10.5281/zenodo.24847659)) of 33,289 cultural landmarks and travel POIs across 93 countries and 11 languages, with Wikidata QIDs, WGS84 coordinates, and fame signals.
 * [Callisto Generated Datasets](https://github.com/Agri-Hub/Callisto-Dataset-Collection) - A list of datasets aiming to enable Artificial Intelligence applications that use Copernicus data.
 * [CBERS on AWS](https://github.com/fredliporace/cbers-on-aws) - Information, tools and data related to the China-Brazil Earth Resources Satellite (CBERS) PDS on AWS.
 * [Cityscapes Dataset](https://www.cityscapes-dataset.com/) -  large-scale dataset that contains a diverse set of stereo video sequences recorded in street scenes from 50 different cities, with high quality pixel-level annotations of 5 000 frames in addition to a larger set of 20 000 weakly annotated frames.
