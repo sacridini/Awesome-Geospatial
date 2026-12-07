@@ -442,6 +442,7 @@ with GNSS (global navigation satellite system).
 
 * [Apple Maps](https://maps.apple.com/) - Apple map service.
 * [Google Maps](https://www.google.com/maps) - Google map service.
+* [Invariant Earth](https://docs.invariant-ai.com/) - Data infrastructure for the physical world: one REST API over 500+ data sources and 1,000+ U.S. fields, from federal, state and county publishers. Free API key; public field catalog.
 * [Microsoft Bing Maps](http://www.bing.com/mapspreview) - Microsoft map service.
 * [OpenStreetMap](http://www.openstreetmap.org/) - OpenStreeMap map service.
 * [Pera Portal](https://portal.geopera.com) - Satellite imagery platform with a free tier: unlimited Sentinel-2 browsing with 45+ spectral indices computed in-browser. Commercial archive search and tasking across 100+ satellites (30 cm to 2 m), per-km² price shown before ordering, public STAC 1.0.0 API.
@@ -521,6 +522,7 @@ with GNSS (global navigation satellite system).
 * [CARTO for Agents](https://docs.carto.com/carto-for-agents) - Official remote MCP server for CARTO, the Agentic GIS platform. Query governed warehouse data, run spatial analysis, create or edit maps and workflows, and render interactive maps in the conversation; every tool call runs inside your own data warehouse (BigQuery, Snowflake, Databricks, Redshift, or PostgreSQL).
 * [emem](https://github.com/Vortx-AI/emem) - Earth memory MCP server that gives AI agents signed geospatial facts and cite-able receipts for place-based questions.
 * [EncDotNet.S100 MCP server](https://github.com/philliphoff/EncDotNet.S100) - MCP server for S-100 nautical charts that lets AI agents query chart features, sample bathymetry, currents and water levels, and plan routes. Runs locally from the project's command-line tool or its desktop chart viewer (SoundCharts), which agents can also drive.
+* [Invariant Earth](https://docs.invariant-ai.com/mcp/installation) - Official hosted MCP server (Streamable HTTP) for Invariant Earth, data infrastructure for the physical world: 500+ data sources and 1,000+ U.S. fields on land and parcels, power and grid, water, environment, hazards, infrastructure, permits and maritime, as agent tools. OAuth sign-in or a free API key; listed in the official MCP Registry as io.github.in-variant/invariant-earth.
 * [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) - A Model Context Protocol (MCP) server that enables GitHub Copilot to interact with Microsoft Planetary Computer Pro.
 * [Velocity](https://github.com/AndrewCTF/velocity) - Self-hosted flight and ship tracker whose MCP server answers with live aircraft and ship positions from public feeds (no API keys), naming the feeds behind each contact and the age of its fix. Areas can be a circle or a polygon.
 
