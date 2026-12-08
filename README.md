@@ -1670,6 +1670,7 @@ for geospatial and tabular data.
 * [Fotoshi](https://fotoshi.com/) - Crowdsourced photos of places and objects linked to OpenStreetMap and Overture identities, with contributor photos under CC BY 4.0 and GeoJSON and STAC APIs.
 * [GBIF](https://www.gbif.org/) - Open access to biodiversity data.
 * [Geoboundaries](https://www.geoboundaries.org/) - The world's largest open, free political boundaries database.
+* [MuniMCP (US Building Permits)](https://munimcp.com) - Normalized live & historical US municipal building permits, parcel/APN timelines, and geocoded construction records across 200 cities in all 50 states via REST, MCP, and Python (`pip install munimcp`).
 * [Geofabrik](http://download.geofabrik.de/) - This is another source of prepared OpenStreetMap data. This distribution is generally built nightly and comes in OSM XML, pbf, and shapefile (for very popular areas) formats.
 * [GeoNames](http://www.geonames.org/) - The GeoNames geographical database covers all countries and contains over eight million place names (cities, postal codes, countries) that are available for download free of charge.
 * [Global Climate Monitor](https://kerdoc.cica.es/) - Global open climate data.
