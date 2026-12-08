@@ -239,6 +239,7 @@ Long list of geospatial analysis tools. Geospatial analysis, or just spatial ana
 * [Planisfy](https://github.com/giseity/planisfy) - Open-source geospatial API platform for MapLibre styles, vector tiles, routing, geocoding, API keys, usage tracking, jobs, and map operations.
 * [Terracotta](https://github.com/DHI/terracotta) - A light-weight, versatile XYZ tile server. MIT-licensed, pure Python, serving Cloud-Optimized GeoTIFF (COG).
 * [THREDDS](https://github.com/Unidata/tds) - The THREDDS Data Server (TDS) is a web server that provides metadata and data access for scientific data sets, using OPeNDAP, OGC WCS, HTTP, and other data access protocols.
+* [tileserver-rs](https://github.com/vinayakkulkarni/tileserver-rs) - Tile server in one Rust binary: vector tiles from PMTiles, MBTiles and PostGIS, raster tiles from COG, DEM and STAC, server-side map rendering with MapLibre Native, OGC API Features and a built-in MCP server.
 * [utilery](https://github.com/tilery/utilery) - Micro vector tile manufacturing from PostGIS.
 * [Zoo Project WPS](http://www.zoo-project.org/) - A WPS (Web Processing Service) implementation written in C, Python and JavaScript. It is an open source platform which implements the WPS 1.0.0 and WPS 2.0.0 standards edited by the Open Geospatial Consortium (OGC). It provides a developer-friendly framework for creating and chaining WPS compliant Web Services.
 
@@ -1500,6 +1501,7 @@ with GNSS (global navigation satellite system).
 * [The Roaring Landmask](https://github.com/gauteh/roaring-landmask) - A fast and memory-limited landmask based on GSHHG for determing whether a point on Earth is on land or in the ocean.
 * [tile-grid](https://crates.io/crates/tile-grid) - Library for map tile grid calculations.
 * [tilejson](https://github.com/georust/tilejson) - tilejson is a crate for serializing/deserializing the TileJSON format.
+* [tileserver-rs](https://github.com/vinayakkulkarni/tileserver-rs) - Tile server for vector tiles (PMTiles, MBTiles, PostGIS), raster tiles (COG, DEM, STAC) and maps rendered on the server with MapLibre Native. It also has OGC API Features and an MCP server.
 * [topojson](https://github.com/georust/topojson) - TopoJSON bindings and utilities for Rust.
 * [Transit](https://github.com/georust/transitfeed) - Work with GTFS files.
 * [transit_model](https://github.com/hove-io/transit_model) - Manage, convert and enrich transit data.
