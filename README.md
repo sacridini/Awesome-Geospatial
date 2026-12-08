@@ -1686,6 +1686,7 @@ for geospatial and tabular data.
 * [Natural Earth](http://www.naturalearthdata.com/) - This site offers public domain map data sets that contain both raster and vector data.
 * [Ookla internet speed data](https://github.com/teamookla/ookla-open-data) - Global network performance metrics.
 * [OpenAerialMap](https://openaerialmap.org/) - Open service for accessing licensed imagery.
+* [Open Blank World Maps](https://github.com/world-geography/open-blank-world-maps) - 18 CC BY 4.0 watermark-free blank political maps and zero-overlap numbered teacher answer keys (144 editable SVGs, 300 DPI US Letter/A4 vector PDFs, PNG previews, and CSV catalog covering 195 sovereign countries and 12 national Admin-1 divisions, derived from Natural Earth).
 * [Overture Maps open data](https://overturemaps.org/download/) - Free and open (CDLA Permissive 2.0) global GeoParquet datasets, updated monthly on AWS S3 and Azure.
 * [RoadDetections](https://github.com/microsoft/RoadDetections) - Road detections from Microsoft Maps aerial imagery.
 * [Sentinel 2 AWS](https://registry.opendata.aws/sentinel-2/) - Sentinel 2 data on Amazon S3.
