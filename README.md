@@ -1656,6 +1656,7 @@ for geospatial and tabular data.
 ## Data Sources
 
 * [99 Boundaries](https://99boundaries.com/) - Download or generate maritime and land country boundaries from OpenStreetMap in GeoJSON and other file formats.
+* [adminboundaries](https://www.adminboundaries.com/) - Administrative boundaries of 47 countries from official national sources, in GeoJSON, TopoJSON, Shapefile, GeoPackage, SVG, CSV and SQL. Commercial, with a free sample.
 * [AIforEarthDataSets](https://github.com/microsoft/AIforEarthDataSets) - Notebooks and documentation for AI-for-Earth-managed datasets on Azure Open Datasets.
 * [ArcGIS Hub](https://hub.arcgis.com/) - Over 380,000 open datasets.
 * [ASTER Data](https://terra.nasa.gov/data/aster-data) - Download ASTER data.
