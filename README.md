@@ -19,9 +19,13 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
   - [GNSS/INS Post Processing](#gnssins-post-processing)
   - [Atmospheric Correction](#atmospheric-correction)
   - [Agent-based Modeling](#agent-based-modeling)
-  - [Landscape Metrics](#landscape-metrics)
-  - [Landscape Modelling](#landscape-modelling)
-  - [Spatial Optimization](#spatial-optimization)
+  - [Spatial Ecology](#spatial-ecology)
+    - [Landscape Metrics and Patterns](#landscape-metrics-and-patterns)
+    - [Connectivity](#connectivity)
+    - [Species Distribution Modelling](#species-distribution-modelling)
+    - [Animal Movement](#animal-movement)
+    - [Land Change Simulation](#land-change-simulation)
+    - [Conservation Planning and Ecosystem Services](#conservation-planning-and-ecosystem-services)
   - [Time Series Analysis](#time-series-analysis)
   - [Libraries](#libraries)
   - [PaaS - Platform as a Service](#paas---platform-as-a-service)
@@ -116,14 +120,12 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
 * [ArcMap Raster Edit Suite](https://github.com/haoliangyu/ares) - An ArcMap Addin that enables manual editing of single pixels on raster layer.
 * [ContextCapture](https://www.bentley.com/software/contextcapture/) - ContextCapture enables you to automatically generate multi-resolution 3D models at any scale and precision.
 * [Correlator3D](https://www.simactive.com/correlator3d-mapping-software-features) - High-end photogrammetry suite.
-* [Dinamica EGO](http://csr.ufmg.br/dinamica/) - Dinamica EGO consists of a sophisticated platform for environmental modeling.
 * [e-Foto](https://www.efoto.eng.uerj.br/) - Free and open source digital photogrammetric workstation.
 * [eCognition](https://geospatial.trimble.com/en/products/software/trimble-ecognition) - GEOBIA software.
 * [ENVI](https://www.nv5geospatialsoftware.com/Products/ENVI) - Geospatial image processing and classification software.
 * [ERDAS](https://www.octave.com/products/geospatial-intelligence/imagine) - Geospatial image processing and classification software.
 * [gdal2tilesp](https://github.com/pramsey/gdal2tilesp) - This enhancement to the gdal2tiles.py script includes additional features.
 * [Global Mapper](http://www.bluemarblegeo.com/products/global-mapper.php) - Geospatial and remote sensing data analysis.
-* [Guidos Toolbox](http://forest.jrc.ec.europa.eu/download/software/guidos/) - Some GDAL functionalities and includes MSPA (Morphological Spatial Pattern Analysis) for connectivity maps.
 * [IDL](https://www.nv5geospatialsoftware.com/Products/IDL) - IDL is a programming language used for data analysis and image processing programming.
 * [INPHO](https://geospatial.trimble.com/en/products/software/trimble-inpho) - INPHO is a Digital Photogrammetry Software.
 * [Matlab](http://www.mathworks.com/products/matlab/) - Multi-paradigm numerical computing environment and fourth-generation programming language.
@@ -357,23 +359,71 @@ with GNSS (global navigation satellite system).
 * [SpaDES](https://spades.predictiveecology.org/) - Metapackage for implementing a variety of event-based models, with a focus on spatially explicit models. These include raster-based, event-based, and agent-based models.
 
 
-## Landscape Metrics
+## Spatial Ecology
+
+### Landscape Metrics and Patterns
+
 * [Fragstats](https://fragstats.org/) - Spatial Pattern Analysis Program for Categorical Maps.
+* [geodiv](https://github.com/bioXgeo/geodiv) - R package for gradient surface metrics that describe the texture and heterogeneity of continuous rasters, such as roughness and fractal dimension.
+* [Guidos Toolbox](https://forest.jrc.ec.europa.eu/en/activities/lpa/gtb/) - Desktop toolbox from the JRC for raster image analysis, with Morphological Spatial Pattern Analysis (MSPA), fragmentation and connectivity tools.
 * [landscapemetrics](https://github.com/r-spatialecology/landscapemetrics) - landscapemetrics is an R package for calculating landscape metrics for categorical landscape patterns in a tidy workflow.
 * [LS_METRICS](https://github.com/LEEClab/LS_METRICS) - A tool for calculating landscape connectivity and other ecologically scaled landscape metrics
-* [Makurhini](https://github.com/connectscape/Makurhini) - R package for calculating fragmentation and landscape connectivity indices used in conservation planning.
 * [nlmpy](https://pypi.org/project/nlmpy/) - A Python package to create neutral landscape models.
 * [NLMR](https://github.com/ropensci/NLMR) - R package to simulate neutral landscape models.
 * [PyLandStats](https://github.com/martibosch/pylandstats) - An open-source Pythonic library to compute landscape metrics.
+* [spatialEco](https://github.com/jeffreyevans/spatialEco) - R package for spatial analysis and modelling of ecological systems, with terrain, texture and landscape indices.
 * [Terraflux](https://sacridini.github.io/terraflux/) - Desktop application and command line for landscape ecology: landscape metrics, habitat patterns, connectivity, conservation planning and land change simulation in a visual model builder, from a laptop to a cluster.
 
+### Connectivity
 
-## Landscape Modelling
+* [Circuitscape](https://circuitscape.org/) - Uses circuit theory to predict connectivity in heterogeneous landscapes for animal movement, gene flow and conservation planning.
+* [Conefor](http://www.conefor.org/) - Quantifies the importance of habitat patches and links for landscape connectivity with graph-based indices such as PC and IIC.
+* [gdistance](https://github.com/AgrDataSci/gdistance) - R package that calculates distances and routes on geographic grids, such as least-cost and random-walk (commute) distances.
+* [Linkage Mapper](https://linkagemapper.org/) - GIS tools that map habitat corridors and pinch points between core areas from least-cost and circuit-theory analysis.
+* [Makurhini](https://github.com/connectscape/Makurhini) - R package for calculating fragmentation and landscape connectivity indices used in conservation planning.
+* [Omniscape](https://github.com/Circuitscape/Omniscape.jl) - Julia package that maps omnidirectional landscape connectivity with circuit theory and the Omniscape algorithm.
+
+### Species Distribution Modelling
+
+* [biomod2](https://github.com/biomodhub/biomod2) - Computer platform for ensemble forecasting of species distributions, enabling the treatment of a range of methodological uncertainties in models and the examination of species-environment relationships.
+* [blockCV](https://github.com/rvalavi/blockCV) - R package that creates spatially or environmentally separated cross-validation folds for species distribution models.
+* [CoordinateCleaner](https://github.com/ropensci/CoordinateCleaner) - R package that flags common spatial and temporal errors in biological collection data before modelling.
+* [ecospat](https://github.com/ecospat/ecospat) - R package of methods for spatial ecology and species distribution modelling, including niche overlap, model evaluation and ensembles of small models.
+* [elapid](https://github.com/earth-chris/elapid) - Python species distribution modelling tools, including a Python implementation of Maxent.
+* [ENMeval](https://github.com/jamiemkass/ENMeval) - R package for automated runs and evaluations of ecological niche models.
+* [kuenm](https://github.com/marlonecobos/kuenm) - kuenm is an R package designed to make the process of model calibration and final model creation easier and more reproducible, and at the same time more robust.
+* [Maxent](https://github.com/mrmaxent/Maxent) - Java application for maximum entropy modelling of species geographic distributions.
+* [maxnet](https://github.com/mrmaxent/maxnet) - R package for modelling species geographic distributions. It implements much of the functionality of the Maxent Java application.
+* [ModelR](https://github.com/Model-R/modleR) - A workflow for ecological niche models based on dismo.
+* [predicts](https://github.com/rspatial/predicts) - R package for spatial predictive modelling, especially species distribution modelling; it replaces dismo and uses terra.
+* [wallace](https://github.com/wallaceEcoMod/wallace) - Interactive and reproducible R Shiny app for ecological niche modelling, from occurrence data to model projection.
+
+### Animal Movement
+
+* [adehabitatHR](https://cran.r-project.org/web/packages/adehabitatHR/index.html) - A collection of tools for the estimation of animals home range.
+* [adehabitatHS](https://cran.r-project.org/web/packages/adehabitatHS/index.html) - A collection of tools for the analysis of habitat selection.
+* [adehabitatLT](https://cran.r-project.org/web/packages/adehabitatLT/index.html) - A collection of tools for the analysis of animal movements.
+* [amt](https://github.com/jmsigner/amt) - R package for animal tracking data: tracks, home ranges and habitat selection with (integrated) step selection functions.
+* [ctmm](https://github.com/ctmm-initiative/ctmm) - R package for continuous-time movement models of animal tracking data, including autocorrelated home ranges (AKDE).
+* [move2](https://cran.r-project.org/web/packages/move2/index.html) - R package for handling, manipulating and exploring animal trajectory data, with direct access to Movebank.
+* [moveVis](https://github.com/16EAGLE/moveVis) - An R package providing tools to visualize movement data (e.g. from GPS tracking) and temporal changes of environmental data (e.g. from remote sensing) by creating video animations.
+* [sftrack](https://github.com/mablab/sftrack) - Modern classes for tracking and movement data.
+
+### Land Change Simulation
+
+* [diffeR](https://cran.r-project.org/web/packages/diffeR/index.html) - R package for metrics of difference between maps, such as quantity and allocation disagreement, for land change analysis.
+* [Dinamica EGO](http://csr.ufmg.br/dinamica/) - Platform for environmental modelling, widely used for land use and land cover change simulation.
+* [FUTURES](https://github.com/ncsu-landscape-dynamics/GRASS_FUTURES) - GRASS GIS urban growth model that simulates the spatial structure of future development.
 * [GLOBIOM](https://iiasa.ac.at/web/home/research/GLOBIOM/GLOBIOM.html) - Global Biosphere Management Model (GLOBIOM) is used to analyze the competition for land use between agriculture, forestry, and bioenergy, which are the main land-based production sectors.
+* [MOLUSCE](https://github.com/nextgis/qgis_molusce) - QGIS plugin for land use change analysis and simulation (Modules for Land Use Change Simulations).
+* [OpenLand](https://github.com/reginalexavier/OpenLand) - R package for quantitative analysis and visualization of land use and land cover change, including intensity analysis.
+* [PLUS](https://github.com/HPSCIL/Patch-generating_Land_Use_Simulation_Model) - Patch-generating Land Use Simulation model, which combines a land expansion analysis strategy with a cellular automata model based on random patch seeds.
+* [TerraME](https://www.terrame.org/) - TerraME is a programming environment for spatial dynamical modelling. It supports cellular automata, agent-based models, and network models running in 2D cell spaces.
+
+### Conservation Planning and Ecosystem Services
+
+* [Biodiverse](https://github.com/shawnlaffan/biodiverse) - Tool for the spatial analysis of diversity, such as species richness, endemism and phylogenetic diversity, with randomisations.
 * [InVEST](https://naturalcapitalproject.stanford.edu/software/invest) - InVEST (Integrated Valuation of Ecosystem Services and Tradeoffs) is a suite of models used to map and value the goods and services from nature that sustain and fulfill human life.
-
-
-## Spatial Optimization
 * [MARXAN](https://marxansolutions.org/) - Marxan is a freely available conservation planning software. It provides decision support to a range of conservation planning problems, including the design of new reserve systems, reporting on the performance of existing reserve systems, and developing multiple-use zoning plans for natural resource management.
 * [prioriactions](https://github.com/prioriactions/prioriactions) - The prioriactions R package uses a mixed integer mathematical programming (MIP) approach for building and solving multi-action conservation planning problems, where the goal is to find an optimal combination of management actions that abate threats, in an efficient way while accounting for connectivity.
 * [prioritizr](https://github.com/prioritizr/prioritizr) - R package that uses integer linear programming (ILP) techniques to provide a flexible interface for building and solving conservation planning problems.
@@ -1131,7 +1181,6 @@ with GNSS (global navigation satellite system).
 ## R
 
 * [ade4](https://cran.r-project.org/web/packages/ade4/index.html) - Tools for multivariate data analysis. Several methods are provided for the analysis (i.e., ordination) of one-table (e.g., principal component analysis, correspondence analysis), two-table (e.g., coinertia analysis, redundancy analysis), three-table (e.g., RLQ analysis) and K-table (e.g., STATIS, multiple coinertia analysis).
-* [adehabitat](https://cran.r-project.org/web/packages/adehabitat/index.html) - A collection of tools for the analysis of habitat selection by animals.
 * [adehabitatHR](https://cran.r-project.org/web/packages/adehabitatHR/index.html) - A collection of tools for the estimation of animals home range.
 * [adehabitatHS](https://cran.r-project.org/web/packages/adehabitatHS/index.html) - A collection of tools for the analysis of habitat selection.
 * [adehabitatLT](https://cran.r-project.org/web/packages/adehabitatLT/index.html) - A collection of tools for the analysis of animal movements.
@@ -1263,7 +1312,7 @@ with GNSS (global navigation satellite system).
 * [popRF](https://github.com/wpgp/popRF) - Random Forest-informed Population Disaggregation.
 * [potential](https://github.com/riatelab/potential) - An R package to compute the potential model as defined by Stewart (1941).
 * [PReMiuM](https://cran.r-project.org/web/packages/PReMiuM/index.html) - Dirichlet Process Bayesian Clustering, Profile Regression.
-* [Prioritizr](https://github.com/prioritizr/prioritizr) - The prioritizr R package uses integer linear programming (ILP) techniques to provide a flexible interface for building and solving conservation planning problems.
+* [prioritizr](https://github.com/prioritizr/prioritizr) - The prioritizr R package uses integer linear programming (ILP) techniques to provide a flexible interface for building and solving conservation planning problems.
 * [ProbitSpatial](https://cran.r-project.org/web/packages/ProbitSpatial/index.html) - Binomial Spatial Probit models for big data.
 * [quickglobe](https://github.com/daranzolin/quickglobe) - View Country Data via a 3D, D3, Globe.
 * [r5r](https://github.com/ipea/r5r) - Package for rapid realistic routing on multimodal transport networks (walk, bike, public transport and car).
@@ -1357,7 +1406,6 @@ with GNSS (global navigation satellite system).
 * [supercells](https://github.com/Nowosad/supercells) - The goal of supercells is to utilize the concept of superpixels to a variety of spatial data.
 * [Tanaka](https://github.com/riatelab/tanaka) - Tanaka Maps with R.
 * [taRifx](https://cran.r-project.org/web/packages/taRifx/index.html) - A collection of various utility and convenience functions.
-* [teamlucc](https://github.com/azvoleff/teamlucc) -  Is designed to facilitate analysis of land use and cover change (LUCC) around the monitoring sites of the Tropical Ecology Assessment and Monitoring (TEAM) Network.
 * [terra](https://github.com/rspatial/terra) - terra is an R package that replaces raster. It has a very similar, but simpler, interface, and it is much faster.
 * [tgp](https://cran.r-project.org/web/packages/tgp/index.html) - Bayesian nonstationary, semiparametric nonlinear regression and design by treed Gaussian processes (GPs) with jumps to the limiting linear model (LLM).
 * [tidync](https://github.com/ropensci/tidync) - Systematic approaches to NetCDF data extraction, manipulation and visualization.
