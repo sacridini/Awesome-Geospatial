@@ -1,0 +1,54 @@
+---
+import { href } from '../lib/data';
+const { q = '' } = Astro.props;
+---
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href={href()}>Awesome Geospatial</a>
+    <form class="header-search" role="search" action={href('search/')} method="get">
+      <label class="visually-hidden" for="site-q">Search the list</label>
+      <input class="field" id="site-q" name="q" type="search" value={q} placeholder="Search tools, press /" autocomplete="off" />
+    </form>
+    <button class="tool-btn" type="button" id="theme-toggle" aria-label="Switch to dark theme">
+      <svg class="icon theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+      <svg class="icon theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <span id="theme-label">Dark theme</span>
+    </button>
+    <a class="tool-btn" href="https://github.com/sacridini/Awesome-Geospatial" rel="noopener">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+      GitHub
+    </a>
+  </div>
+</header>
+
+<script>
+  const root = document.documentElement;
+  const btn = document.getElementById('theme-toggle') as HTMLButtonElement;
+  const label = document.getElementById('theme-label') as HTMLElement;
+  const isDark = () => root.dataset.theme === 'dark';
+  function sync() {
+    const dark = isDark();
+    label.textContent = dark ? 'Light theme' : 'Dark theme';
+    btn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+  sync();
+  btn.addEventListener('click', () => {
+    const next = isDark() ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch {}
+    sync();
+  });
+
+  const input = document.getElementById('site-q') as HTMLInputElement;
+  document.addEventListener('keydown', (e) => {
+    const t = e.target as HTMLElement;
+    const typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable);
+    if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      input.focus();
+      input.select();
+    } else if (e.key === 'Escape' && document.activeElement === input) {
+      input.blur();
+    }
+  });
+</script>

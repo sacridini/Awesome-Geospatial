@@ -1,0 +1,15 @@
+---
+import { generatedAt } from '../lib/data';
+const date = new Date(generatedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const repo = 'https://github.com/sacridini/Awesome-Geospatial';
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <ul>
+      <li><a href={`${repo}/edit/master/README.md`} rel="noopener">Edit the list on GitHub</a></li>
+      <li><a href={`${repo}/blob/master/CONTRIBUTING.md`} rel="noopener">How to contribute</a></li>
+      <li><a href={`${repo}/blob/master/LICENSE`} rel="noopener">License: CC0 1.0</a></li>
+    </ul>
+    <p>Data refreshed <time datetime={generatedAt}>{date}</time>.</p>
+  </div>
+</footer>

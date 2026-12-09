@@ -1,0 +1,315 @@
+[
+  {
+    "id": "detect-deforestation",
+    "title": "Detect deforestation and forest disturbance",
+    "keywords": ["deforestation", "forest loss", "disturbance", "logging", "degradation", "clearing"],
+    "targets": [{ "section": "time-series-analysis", "subsection": "change-detection-and-trends" }],
+    "tools": ["LandTrendr (LT-GEE)", "CCDC", "CODED", "bfast", "Zeit", "Janus"]
+  },
+  {
+    "id": "monitor-change-near-real-time",
+    "title": "Monitor land change in near real time",
+    "keywords": ["near real time", "alerts", "monitoring", "early warning", "nrt"],
+    "targets": [{ "section": "time-series-analysis", "subsection": "change-detection-and-trends" }],
+    "tools": ["nrt", "pyxccd", "bfast", "Rbeast"]
+  },
+  {
+    "id": "extract-phenology",
+    "title": "Extract vegetation phenology from satellite time series",
+    "keywords": ["phenology", "growing season", "start of season", "ndvi curve", "smoothing", "greenness"],
+    "targets": [{ "section": "time-series-analysis", "subsection": "phenology-and-smoothing" }],
+    "tools": ["TIMESAT", "phenofit", "PhenoloPy", "FORCE"]
+  },
+  {
+    "id": "classify-crops-time-series",
+    "title": "Classify crops and land cover from image time series",
+    "keywords": ["crop type", "crop mapping", "land cover classification", "time series classification", "agriculture"],
+    "targets": [
+      { "section": "time-series-analysis", "subsection": "classification-and-deep-learning" },
+      { "section": "time-series-analysis", "subsection": "platforms-and-toolkits" }
+    ],
+    "tools": ["sits", "TempCNN", "U-TAE", "PSE-TAE", "TSViT", "dtwSat"]
+  },
+  {
+    "id": "segment-objects-in-imagery",
+    "title": "Segment buildings, trees or other objects in imagery",
+    "keywords": ["segmentation", "segment anything", "sam", "building footprints", "tree crowns", "object extraction"],
+    "targets": [
+      { "section": "deep-learning", "subsection": "segment-anything-and-gis-plugins" },
+      { "section": "deep-learning", "subsection": "frameworks-and-libraries" }
+    ],
+    "tools": ["segment-geospatial", "SamGIS", "DeepForest", "Raster Vision"]
+  },
+  {
+    "id": "train-deep-learning-models",
+    "title": "Train deep learning models on satellite imagery",
+    "keywords": ["deep learning", "pytorch", "training", "neural network", "machine learning", "datasets"],
+    "targets": [
+      { "section": "deep-learning", "subsection": "frameworks-and-libraries" },
+      { "section": "deep-learning", "subsection": "data-preparation-and-labeling" }
+    ],
+    "tools": ["TorchGeo", "Raster Vision", "eo-learn", "Label Maker"]
+  },
+  {
+    "id": "label-training-data",
+    "title": "Prepare and label training data for imagery",
+    "keywords": ["labeling", "annotation", "training chips", "tiles", "dataset preparation"],
+    "targets": [{ "section": "deep-learning", "subsection": "data-preparation-and-labeling" }],
+    "tools": ["Label Maker", "geochips", "AIDE"]
+  },
+  {
+    "id": "download-satellite-imagery",
+    "title": "Find and download satellite imagery",
+    "keywords": ["sentinel", "landsat", "download", "imagery", "satellite data", "scenes"],
+    "targets": [{ "section": "data-sources", "subsection": "satellite-and-aerial-imagery" }],
+    "tools": ["Copernicus Data Space Ecosystem", "USGS Earth Explorer", "NASA Earth Data", "Sentinel 2 AWS"]
+  },
+  {
+    "id": "search-stac-catalogs",
+    "title": "Search STAC catalogs and build data cubes",
+    "keywords": ["stac", "data cube", "datacube", "cloud native", "cog", "xarray"],
+    "targets": [{ "section": "python" }, { "section": "r" }],
+    "tools": ["PySTAC", "stackstac", "rstac", "gdalcubes", "xcube", "sentle"]
+  },
+  {
+    "id": "atmospheric-correction",
+    "title": "Correct imagery for the atmosphere",
+    "keywords": ["atmospheric correction", "surface reflectance", "radiometric correction", "6s", "level 2"],
+    "targets": [{ "section": "atmospheric-correction" }],
+    "tools": ["6S", "Py6S", "FORCE"]
+  },
+  {
+    "id": "process-sar-insar",
+    "title": "Process SAR and InSAR data",
+    "keywords": ["sar", "radar", "insar", "interferometry", "sentinel-1", "deformation", "subsidence"],
+    "targets": [{ "section": "radar" }],
+    "tools": ["SNAP", "PySAR", "LiCSBAS", "PyRate"]
+  },
+  {
+    "id": "process-lidar",
+    "title": "Process lidar point clouds",
+    "keywords": ["lidar", "point cloud", "las", "laz", "copc", "ground classification", "dtm"],
+    "targets": [{ "section": "lidar" }],
+    "tools": ["PDAL", "LAStools", "CloudCompare", "WhiteboxTools"]
+  },
+  {
+    "id": "visualize-point-clouds-3d",
+    "title": "Visualize 3D data and point clouds in the browser",
+    "keywords": ["3d", "globe", "point cloud viewer", "3d tiles", "terrain", "webgl"],
+    "targets": [
+      { "section": "3d-application" },
+      { "section": "web-map-development", "subsection": "mapping-libraries" }
+    ],
+    "tools": ["CesiumJS", "deck.gl", "Terrain Viewer"]
+  },
+  {
+    "id": "terrain-hydrology",
+    "title": "Analyse terrain and hydrology from a DEM",
+    "keywords": ["dem", "terrain", "watershed", "flow accumulation", "hydrology", "slope", "elevation"],
+    "targets": [
+      { "section": "data-sources", "subsection": "elevation-and-hydrography" },
+      { "section": "geographic-information-system" }
+    ],
+    "tools": ["WhiteboxTools", "TauDEM", "RichDEM", "SAGA"]
+  },
+  {
+    "id": "build-web-map",
+    "title": "Build an interactive web map",
+    "keywords": ["web map", "javascript", "interactive map", "leaflet", "maplibre", "openlayers"],
+    "targets": [{ "section": "web-map-development", "subsection": "mapping-libraries" }],
+    "tools": ["Leaflet", "MapLibre GL", "OpenLayers", "deck.gl"]
+  },
+  {
+    "id": "web-map-framework-components",
+    "title": "Add maps to a React, Vue or Angular app",
+    "keywords": ["react", "vue", "angular", "nuxt", "components", "frontend"],
+    "targets": [{ "section": "web-map-development", "subsection": "framework-components" }],
+    "tools": ["v-maplibre", "mapcn-vue", "react-simple-maps"]
+  },
+  {
+    "id": "serve-map-tiles",
+    "title": "Serve vector or raster map tiles",
+    "keywords": ["tile server", "vector tiles", "raster tiles", "mbtiles", "pmtiles", "wms", "wmts", "ogc"],
+    "targets": [{ "section": "web-map-server" }],
+    "tools": ["tileserver-rs", "Martin", "pg_tileserv", "titiler", "Geoserver"]
+  },
+  {
+    "id": "build-vector-tiles",
+    "title": "Generate vector tiles from OpenStreetMap or your data",
+    "keywords": ["vector tiles", "tileset", "openstreetmap", "osm", "basemap"],
+    "targets": [{ "section": "tools" }, { "section": "web-map-server" }],
+    "tools": ["Planetiler", "geojson-vt"]
+  },
+  {
+    "id": "spatial-database",
+    "title": "Store and query spatial data in a database",
+    "keywords": ["database", "sql", "postgis", "spatial index", "postgres", "query"],
+    "targets": [{ "section": "database" }],
+    "tools": ["PostGIS", "MobilityDB"]
+  },
+  {
+    "id": "big-geospatial-data",
+    "title": "Process big geospatial data on clusters",
+    "keywords": ["big data", "spark", "distributed", "cluster", "scalable", "hadoop"],
+    "targets": [{ "section": "geospatial-big-data" }],
+    "tools": ["Apache Sedona", "GeoMesa"]
+  },
+  {
+    "id": "vector-analysis-python",
+    "title": "Analyse vector data in Python",
+    "keywords": ["python", "vector", "geometry", "shapefile", "geodataframe", "overlay"],
+    "targets": [{ "section": "python" }],
+    "tools": ["GeoPandas", "Shapely", "osmnx"]
+  },
+  {
+    "id": "raster-analysis-python",
+    "title": "Read, write and analyse rasters in Python",
+    "keywords": ["raster", "geotiff", "python", "array", "cog"],
+    "targets": [{ "section": "python" }],
+    "tools": ["rioxarray", "xarray", "GDAL"]
+  },
+  {
+    "id": "spatial-analysis-r",
+    "title": "Do spatial analysis in R",
+    "keywords": ["r", "cran", "sf", "terra", "spatial statistics"],
+    "targets": [{ "section": "r" }],
+    "tools": ["sf", "terra", "spdep", "stars"]
+  },
+  {
+    "id": "spatial-statistics",
+    "title": "Run spatial statistics and autocorrelation analysis",
+    "keywords": ["spatial statistics", "autocorrelation", "moran", "hot spots", "regression", "geostatistics", "kriging"],
+    "targets": [{ "section": "python" }, { "section": "r" }],
+    "tools": ["PySAL", "spdep", "gstat", "GeoDa"]
+  },
+  {
+    "id": "google-earth-engine",
+    "title": "Work with Google Earth Engine",
+    "keywords": ["earth engine", "gee", "cloud computing", "planetary scale"],
+    "targets": [{ "section": "google-earth-engine" }],
+    "tools": ["geemap", "rgee"]
+  },
+  {
+    "id": "desktop-gis",
+    "title": "Pick a desktop GIS",
+    "keywords": ["desktop gis", "gis software", "mapping software", "open source gis"],
+    "targets": [{ "section": "geographic-information-system" }],
+    "tools": ["QGIS", "RustGIS", "SAGA", "GeoDa"]
+  },
+  {
+    "id": "landscape-metrics",
+    "title": "Compute landscape metrics and fragmentation",
+    "keywords": ["landscape metrics", "fragmentation", "patches", "fragstats", "habitat pattern", "mspa"],
+    "targets": [{ "section": "spatial-ecology", "subsection": "landscape-metrics-and-patterns" }],
+    "tools": ["Fragstats", "landscapemetrics", "PyLandStats", "Guidos Toolbox", "Terraflux"]
+  },
+  {
+    "id": "habitat-connectivity",
+    "title": "Map habitat connectivity and corridors",
+    "keywords": ["connectivity", "corridors", "circuit theory", "least cost", "gene flow", "resistance"],
+    "targets": [{ "section": "spatial-ecology", "subsection": "connectivity" }],
+    "tools": ["Circuitscape", "Omniscape", "Linkage Mapper", "Conefor", "Makurhini"]
+  },
+  {
+    "id": "species-distribution-models",
+    "title": "Model species distributions",
+    "keywords": ["species distribution", "sdm", "niche model", "maxent", "occurrence", "biodiversity"],
+    "targets": [{ "section": "spatial-ecology", "subsection": "species-distribution-modelling" }],
+    "tools": ["Maxent", "biomod2", "wallace", "ENMeval", "elapid"]
+  },
+  {
+    "id": "animal-movement",
+    "title": "Analyse animal movement and home ranges",
+    "keywords": ["animal movement", "tracking", "gps collar", "home range", "telemetry", "trajectory"],
+    "targets": [{ "section": "spatial-ecology", "subsection": "animal-movement" }],
+    "tools": ["amt", "ctmm", "move2", "adehabitatHR"]
+  },
+  {
+    "id": "simulate-land-use-change",
+    "title": "Simulate land use and land cover change",
+    "keywords": ["land use change", "lucc", "cellular automata", "scenarios", "urban growth", "simulation"],
+    "targets": [{ "section": "spatial-ecology", "subsection": "land-change-simulation" }],
+    "tools": ["Dinamica EGO", "PLUS", "MOLUSCE", "FUTURES", "OpenLand"]
+  },
+  {
+    "id": "conservation-planning",
+    "title": "Plan protected areas and conservation priorities",
+    "keywords": ["conservation planning", "prioritization", "protected areas", "reserve design", "marxan"],
+    "targets": [{ "section": "spatial-ecology", "subsection": "conservation-planning-and-ecosystem-services" }],
+    "tools": ["MARXAN", "Zonation", "prioritizr"]
+  },
+  {
+    "id": "ecosystem-services",
+    "title": "Map and value ecosystem services",
+    "keywords": ["ecosystem services", "carbon", "natural capital", "valuation"],
+    "targets": [{ "section": "spatial-ecology", "subsection": "conservation-planning-and-ecosystem-services" }],
+    "tools": ["InVEST"]
+  },
+  {
+    "id": "agent-based-models",
+    "title": "Build agent-based and spatial simulation models",
+    "keywords": ["agent-based", "abm", "simulation", "cellular automata", "individual-based"],
+    "targets": [{ "section": "agent-based-modeling" }],
+    "tools": ["SpaDES", "TerraME"]
+  },
+  {
+    "id": "drone-photogrammetry",
+    "title": "Process drone imagery and photogrammetry",
+    "keywords": ["drone", "uav", "photogrammetry", "orthomosaic", "structure from motion"],
+    "targets": [{ "section": "tools" }, { "section": "3d-application" }],
+    "tools": ["OpenDroneMap", "WebODM"]
+  },
+  {
+    "id": "gnss-post-processing",
+    "title": "Post-process GNSS observations",
+    "keywords": ["gnss", "gps", "rtk", "ppp", "rinex", "positioning"],
+    "targets": [{ "section": "gnssins-post-processing" }],
+    "tools": ["RTKLIB"]
+  },
+  {
+    "id": "geocoding-routing-apis",
+    "title": "Geocode addresses and compute routes with an API",
+    "keywords": ["geocoding", "routing", "directions", "isochrones", "api", "addresses"],
+    "targets": [{ "section": "saas---software-as-a-service" }],
+    "tools": ["OpenCage Geocoding API", "GraphHopper Route Optimization API", "TomTom"]
+  },
+  {
+    "id": "base-data-boundaries",
+    "title": "Get boundaries, places and base map data",
+    "keywords": ["boundaries", "admin", "countries", "places", "openstreetmap", "basemap data", "gazetteer"],
+    "targets": [{ "section": "data-sources", "subsection": "base-data-and-boundaries" }],
+    "tools": ["Natural Earth", "Geoboundaries", "Overture Maps open data", "Geofabrik", "GeoNames"]
+  },
+  {
+    "id": "population-data",
+    "title": "Find population and socioeconomic data",
+    "keywords": ["population", "demographics", "census", "socioeconomic", "gridded population"],
+    "targets": [{ "section": "data-sources", "subsection": "population-socioeconomic-and-infrastructure" }],
+    "tools": ["WorldPop", "European population grids - GISCO", "World Bank"]
+  },
+  {
+    "id": "thematic-cartography",
+    "title": "Make thematic maps and cartographic visualizations",
+    "keywords": ["cartography", "thematic map", "choropleth", "visualization", "static map", "plotting"],
+    "targets": [{ "section": "visualization" }],
+    "tools": ["kepler.gl", "Cartopy", "Folium", "Bertin.js"]
+  },
+  {
+    "id": "ai-agents-gis",
+    "title": "Connect AI assistants to geospatial tools",
+    "keywords": ["mcp", "ai agent", "llm", "assistant", "chatgpt", "claude"],
+    "targets": [{ "section": "mcp-servers" }, { "section": "agent-skills" }],
+    "tools": []
+  },
+  {
+    "id": "learn-gis",
+    "title": "Learn GIS and remote sensing",
+    "keywords": ["learn", "books", "course", "tutorial", "beginner", "podcast"],
+    "targets": [
+      { "section": "free-and-open-source-books" },
+      { "section": "cheat-sheets" },
+      { "section": "podcasts" }
+    ],
+    "tools": []
+  }
+]

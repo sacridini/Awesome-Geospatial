@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/data';
+---
+<Base title="Page not found" description="This page does not exist." noindex>
+  <div class="wrap plain-page">
+    <h1>This page is not on the map</h1>
+    <p>The link may be old, or the entry may have moved to another section. Search for what you were after.</p>
+    <form class="big-search" role="search" action={href('search/')} method="get">
+      <label class="visually-hidden" for="nf-q">Search the list</label>
+      <input class="field" id="nf-q" name="q" type="search" placeholder="Search tools, data and services" autocomplete="off" />
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <p><a href={href()}>Go to the home page</a></p>
+  </div>
+</Base>

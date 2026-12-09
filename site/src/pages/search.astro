@@ -1,0 +1,256 @@
+---
+import Base from '../layouts/Base.astro';
+import { entries, href, kindLabel, tasks } from '../lib/data';
+
+const languages = [...new Set(entries.flatMap((e) => e.languages))].sort((a, b) => a.localeCompare(b));
+const taskData = tasks.map((t) => ({ id: t.id, title: t.title, keywords: t.keywords }));
+const kinds = Object.entries(kindLabel);
+---
+<Base title="Search" description="Search the full list of open geospatial tools, datasets and services.">
+  <div class="wrap search-page" id="search-root" data-base={href()} data-index={href('search-index.json')}>
+    <h1>Search</h1>
+    <form id="search-form" role="search" action={href('search/')} method="get" class="big-search" style="max-width:48rem">
+      <label class="visually-hidden" for="q">Search the list</label>
+      <input class="field" id="q" name="q" type="search" autocomplete="off" placeholder="Name, topic, language or task" />
+      <button class="btn" type="submit">Search</button>
+    </form>
+
+    <div class="filters" id="filters">
+      <fieldset>
+        <legend>Type</legend>
+        {kinds.map(([k, label]) => <label><input type="checkbox" name="kind" value={k} checked /> {label}</label>)}
+      </fieldset>
+      <label>Language
+        <select id="lang" name="lang">
+          <option value="">Any</option>
+          {languages.map((l) => <option value={l}>{l}</option>)}
+        </select>
+      </label>
+      <label><input type="checkbox" id="recent" /> Updated in the last 2 years</label>
+      <label><input type="checkbox" id="noarch" /> Hide archived</label>
+    </div>
+
+    <noscript><p>Search needs JavaScript. You can also browse the <a href={href()}>atlas index</a> on the home page.</p></noscript>
+    <p class="result-count" id="count" aria-live="polite"></p>
+    <section class="match-tasks" id="match-tasks" hidden aria-labelledby="mt-h">
+      <h2 id="mt-h">Matching tasks</h2>
+      <ul class="task-list" id="match-tasks-list"></ul>
+    </section>
+    <ul class="entries" id="results"></ul>
+    <p class="empty" id="empty" hidden></p>
+    <button class="btn more" type="button" id="more" hidden>Show more results</button>
+    <script type="application/json" id="tasks-data" set:html={JSON.stringify(taskData)}></script>
+  </div>
+</Base>
+
+<script>
+  import MiniSearch from 'minisearch';
+
+  interface Rec {
+    i: string; n: string; u: string; d: string; s: string[]; ss?: string[]; l?: string[];
+    k: string; p: string; st?: number; pu?: string; a?: 1;
+  }
+  interface TaskRec { id: string; title: string; keywords: string[] }
+
+  const root = document.getElementById('search-root') as HTMLElement;
+  const base = root.dataset.base!;
+  const tasks: TaskRec[] = JSON.parse(document.getElementById('tasks-data')!.textContent!);
+  const q = document.getElementById('q') as HTMLInputElement;
+  const headerQ = document.getElementById('site-q') as HTMLInputElement | null;
+  const form = document.getElementById('search-form') as HTMLFormElement;
+  const kindBoxes = [...document.querySelectorAll<HTMLInputElement>('input[name="kind"]')];
+  const lang = document.getElementById('lang') as HTMLSelectElement;
+  const recent = document.getElementById('recent') as HTMLInputElement;
+  const noarch = document.getElementById('noarch') as HTMLInputElement;
+  const countEl = document.getElementById('count')!;
+  const resultsEl = document.getElementById('results')!;
+  const emptyEl = document.getElementById('empty')!;
+  const moreBtn = document.getElementById('more') as HTMLButtonElement;
+  const mtSection = document.getElementById('match-tasks')!;
+  const mtList = document.getElementById('match-tasks-list')!;
+  const PAGE = 40;
+
+  // restore state from the URL
+  const params = new URLSearchParams(location.search);
+  q.value = params.get('q') ?? '';
+  if (headerQ) headerQ.value = q.value;
+  if (params.has('kind')) {
+    const on = new Set((params.get('kind') ?? '').split(','));
+    kindBoxes.forEach((b) => (b.checked = on.has(b.value)));
+  }
+  lang.value = params.get('lang') ?? '';
+  if (lang.value !== (params.get('lang') ?? '')) lang.value = '';
+  recent.checked = params.get('recent') === '1';
+  noarch.checked = params.get('noarch') === '1';
+
+  let mini: MiniSearch<Rec> | null = null;
+  let byId = new Map<string, Rec>();
+  let shown = 0;
+  let current: Rec[] = [];
+
+  const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
+  function matchTasks(query: string): TaskRec[] {
+    const terms = norm(query).split(/[^a-z0-9]+/).filter(Boolean);
+    if (!terms.length) return [];
+    return tasks.filter((t) => {
+      const hay = norm(`${t.title} ${t.keywords.join(' ')}`);
+      return terms.every((w) => hay.includes(w));
+    });
+  }
+
+  function syncUrl() {
+    const p = new URLSearchParams();
+    if (q.value.trim()) p.set('q', q.value.trim());
+    const kinds = kindBoxes.filter((b) => b.checked).map((b) => b.value);
+    if (kinds.length !== kindBoxes.length) p.set('kind', kinds.join(','));
+    if (lang.value) p.set('lang', lang.value);
+    if (recent.checked) p.set('recent', '1');
+    if (noarch.checked) p.set('noarch', '1');
+    const s = p.toString();
+    history.replaceState(null, '', location.pathname + (s ? `?${s}` : ''));
+    if (headerQ) headerQ.value = q.value;
+  }
+
+  function ago(iso: string): string {
+    const days = Math.floor((Date.now() - new Date(iso).getTime()) / 86400000);
+    if (days < 30) return days <= 0 ? 'today' : `${days} days ago`;
+    const months = Math.floor(days / 30.44);
+    if (months < 24) return months <= 1 ? '1 month ago' : `${months} months ago`;
+    return `${Math.floor(months / 12)} years ago`;
+  }
+  function compact(n: number): string {
+    if (n < 1000) return String(n);
+    if (n < 10000) return `${(n / 1000).toFixed(1).replace(/\.0$/, '')}k`;
+    if (n < 1e6) return `${Math.round(n / 1000)}k`;
+    return `${(n / 1e6).toFixed(1).replace(/\.0$/, '')}M`;
+  }
+  const kindName: Record<string, string> = { software: 'Software', service: 'Service', data: 'Dataset', resource: 'Resource' };
+
+  function el(tag: string, cls?: string, text?: string): HTMLElement {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function metaItem(icon: string, text: string, cls?: string): HTMLElement {
+    const li = el('li', cls);
+    li.innerHTML = `<svg class="icon" aria-hidden="true"><use href="#${icon}"></use></svg>`;
+    li.append(el('span', undefined, text));
+    return li;
+  }
+
+  function row(r: Rec): HTMLElement {
+    const li = el('li', 'entry');
+    const head = el('div', 'entry-head');
+    const a = el('a', 'entry-name', r.n) as HTMLAnchorElement;
+    a.href = r.u; a.rel = 'noopener';
+    head.append(a, el('span', 'tag', kindName[r.k] ?? r.k));
+    (r.l ?? []).forEach((l) => head.append(el('span', 'tag lang', l)));
+    li.append(head);
+    if (r.d) li.append(el('p', 'entry-desc', r.d.length > 260 ? r.d.slice(0, 257).trimEnd() + '...' : r.d));
+    if (r.st !== undefined) {
+      const ul = el('ul', 'entry-meta');
+      if (r.a) ul.append(el('li', 'archived', 'Archived'));
+      ul.append(metaItem('i-star', `${compact(r.st)} stars`, 'num'));
+      if (r.pu) {
+        const months = (Date.now() - new Date(r.pu).getTime()) / (30.44 * 86400000);
+        ul.append(metaItem('i-clock', `Updated ${ago(r.pu)}`, !r.a && months < 6 ? 'fresh' : undefined));
+      }
+      li.append(ul);
+    }
+    const where = el('p', 'in-sections');
+    const link = el('a', undefined, `Find in ${r.s[0]}${r.s.length > 1 ? ` and ${r.s.length - 1} more` : ''}`) as HTMLAnchorElement;
+    link.href = `${base}${r.p}/#${r.i}`;
+    where.append(link);
+    li.append(where);
+    return li;
+  }
+
+  function renderMore() {
+    const next = current.slice(shown, shown + PAGE);
+    next.forEach((r) => resultsEl.append(row(r)));
+    shown += next.length;
+    moreBtn.hidden = shown >= current.length;
+  }
+
+  function filtersActive() {
+    return kindBoxes.some((b) => !b.checked) || !!lang.value || recent.checked || noarch.checked;
+  }
+
+  function run() {
+    const query = q.value.trim();
+    syncUrl();
+    resultsEl.replaceChildren();
+    emptyEl.hidden = true;
+    moreBtn.hidden = true;
+    shown = 0;
+    current = [];
+
+    // tasks
+    const mt = query ? matchTasks(query) : tasks;
+    mtList.replaceChildren();
+    mt.forEach((t) => {
+      const li = el('li');
+      const a = el('a', undefined, t.title) as HTMLAnchorElement;
+      a.href = `${base}tasks/${t.id}/`;
+      li.append(a);
+      mtList.append(li);
+    });
+    mtSection.hidden = mt.length === 0;
+    (mtSection.querySelector('h2') as HTMLElement).textContent = query ? 'Matching tasks' : 'What do you want to do?';
+
+    if (!mini) { countEl.textContent = 'Loading the search index.'; return; }
+    if (!query && !filtersActive()) {
+      countEl.textContent = '';
+      return;
+    }
+
+    const kinds = new Set(kindBoxes.filter((b) => b.checked).map((b) => b.value));
+    const cutoff = Date.now() - 2 * 365.25 * 86400000;
+    const keep = (r: Rec) =>
+      kinds.has(r.k) &&
+      (!lang.value || (r.l ?? []).includes(lang.value)) &&
+      (!recent.checked || (!!r.pu && new Date(r.pu).getTime() >= cutoff)) &&
+      (!noarch.checked || !r.a);
+
+    if (query) {
+      current = mini.search(query, { fuzzy: 0.2, prefix: true, boost: { n: 3 }, filter: (res) => keep(byId.get(res.id as string)!) })
+        .map((r) => byId.get(r.id as string)!);
+    } else {
+      current = [...byId.values()].filter(keep).sort((a, b) => a.n.localeCompare(b.n));
+    }
+
+    countEl.textContent = `${current.length} ${current.length === 1 ? 'result' : 'results'}`;
+    if (current.length === 0) {
+      emptyEl.hidden = false;
+      emptyEl.textContent = filtersActive()
+        ? 'Nothing matches. Try removing a filter or searching for a shorter word.'
+        : 'Nothing matches. Try a shorter word, or a different spelling.';
+      return;
+    }
+    renderMore();
+  }
+
+  q.addEventListener('input', run);
+  form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  [...kindBoxes, lang, recent, noarch].forEach((c) => c.addEventListener('change', run));
+  moreBtn.addEventListener('click', renderMore);
+
+  run();
+  fetch(root.dataset.index!)
+    .then((r) => r.json())
+    .then((recs: Rec[]) => {
+      byId = new Map(recs.map((r) => [r.i, r]));
+      mini = new MiniSearch<Rec>({
+        idField: 'i',
+        fields: ['n', 'd', 's', 'ss', 'l'],
+        extractField: (doc, field) => {
+          const v = (doc as unknown as Record<string, unknown>)[field];
+          return Array.isArray(v) ? v.join(' ') : (v as string);
+        },
+      });
+      mini.addAll(recs);
+      run();
+    })
+    .catch(() => { countEl.textContent = 'The search index could not be loaded. Reload the page to try again.'; });
+</script>

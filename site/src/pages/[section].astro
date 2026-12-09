@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import Sidebar from '../components/Sidebar.astro';
+import EntryRow from '../components/EntryRow.astro';
+import { entriesIn, sections } from '../lib/data';
+
+export function getStaticPaths() {
+  return sections.map((s) => ({ params: { section: s.id }, props: { section: s } }));
+}
+const { section } = Astro.props;
+const all = entriesIn(section.id);
+const seen = new Set<string>();
+const blocks = [
+  { id: null as string | null, title: null as string | null },
+  ...section.subsections.map((s) => ({ id: s.id as string | null, title: s.title as string | null })),
+]
+  .map((b) => ({ ...b, rows: entriesIn(section.id, b.id) }))
+  .filter((b) => b.rows.length > 0);
+const noun = all.length === 1 ? 'entry' : 'entries';
+---
+<Base title={section.title} description={`${all.length} ${noun} in ${section.title}: open geospatial tools, libraries, data and services.`}>
+  <div class="wrap page">
+    <Sidebar current={section.id} />
+    <article id="section-main">
+      <div class="page-head">
+        <h1>{section.title}</h1>
+        <p class="sub num">{all.length} {noun}</p>
+      </div>
+      <div class="controls">
+        <label>Sort by
+          <select id="sort">
+            <option value="name">A to Z</option>
+            <option value="stars">Most stars</option>
+            <option value="updated">Recently updated</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="hide-archived" /> Hide archived</label>
+      </div>
+      {blocks.map((b) => (
+        <section class="sub-block" aria-labelledby={b.id ? `s-${b.id}` : undefined}>
+          {b.title && <h2 id={`s-${b.id}`}>{b.title}<span class="num">{b.rows.length}</span></h2>}
+          <ul class="entries" data-list>
+            {b.rows.map((e) => {
+              const first = !seen.has(e.id);
+              seen.add(e.id);
+              return <EntryRow entry={e} withId={first} />;
+            })}
+          </ul>
+        </section>
+      ))}
+    </article>
+  </div>
+</Base>
+
+<script>
+  const article = document.getElementById('section-main') as HTMLElement;
+  const sortSel = document.getElementById('sort') as HTMLSelectElement;
+  const hide = document.getElementById('hide-archived') as HTMLInputElement;
+  const lists = [...article.querySelectorAll<HTMLElement>('[data-list]')];
+  const original = new Map(lists.map((l) => [l, [...l.children] as HTMLElement[]]));
+
+  const cmp: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+    stars: (a, b) => Number(b.dataset.stars) - Number(a.dataset.stars),
+    updated: (a, b) => (b.dataset.pushed ?? '').localeCompare(a.dataset.pushed ?? ''),
+  };
+  function apply() {
+    for (const l of lists) {
+      const rows = [...original.get(l)!];
+      const f = cmp[sortSel.value];
+      if (f) rows.sort(f);
+      l.append(...rows);
+    }
+    article.classList.toggle('hide-archived', hide.checked);
+  }
+  sortSel.addEventListener('change', apply);
+  hide.addEventListener('change', apply);
+</script>

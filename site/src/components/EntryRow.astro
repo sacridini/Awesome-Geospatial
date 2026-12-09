@@ -1,0 +1,41 @@
+---
+import { ago, compact, entryById, entryHref, kindLabel, monthsSince, type Entry } from '../lib/data';
+
+interface Props { entry: Entry; withId?: boolean }
+const { entry: e, withId = true } = Astro.props;
+const m = e.meta;
+const fresh = m ? monthsSince(m.pushedAt) < 6 && !m.archived : false;
+const license = m?.license && m.license !== 'NOASSERTION' ? m.license : null;
+const related = e.related.map((id) => entryById.get(id)).filter((r) => r !== undefined).slice(0, 6);
+---
+<li
+  class="entry"
+  id={withId ? e.id : undefined}
+  data-name={e.name.toLowerCase()}
+  data-stars={m ? m.stars : -1}
+  data-pushed={m ? m.pushedAt : ''}
+  data-archived={m?.archived ? 'true' : 'false'}
+>
+  <div class="entry-head">
+    <a class="entry-name" href={e.url} rel="noopener">{e.name}</a>
+    <span class="tag">{kindLabel[e.kind]}</span>
+    {e.languages.map((l) => <span class="tag lang">{l}</span>)}
+  </div>
+  {e.descriptionHtml && <p class="entry-desc" set:html={e.descriptionHtml} />}
+  {m && (
+    <ul class="entry-meta">
+      {m.archived && <li class="archived">Archived</li>}
+      <li class="num"><svg class="icon" aria-hidden="true"><use href="#i-star" /></svg><span>{compact(m.stars)}<span class="visually-hidden"> stars</span></span></li>
+      <li class:list={[fresh && 'fresh']}><svg class="icon" aria-hidden="true"><use href="#i-clock" /></svg><span>Updated <time datetime={m.pushedAt}>{ago(m.pushedAt)}</time></span></li>
+      {license && <li><svg class="icon" aria-hidden="true"><use href="#i-scale" /></svg><span>{license}</span></li>}
+    </ul>
+  )}
+  {related.length > 0 && (
+    <details class="related">
+      <summary>Related ({related.length})</summary>
+      <ul>
+        {related.map((r) => <li><a href={entryHref(r)}>{r.name}</a></li>)}
+      </ul>
+    </details>
+  )}
+</li>

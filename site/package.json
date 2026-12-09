@@ -1,0 +1,23 @@
+{
+  "name": "awesome-geospatial-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "site": "npm run data && npm run build",
+    "check": "node scripts/check-dist.mjs",
+    "data:parse": "node scripts/parse-readme.mjs",
+    "data:github": "node scripts/fetch-github.mjs",
+    "data:related": "node scripts/related.mjs",
+    "data": "npm run data:parse && npm run data:github && npm run data:related"
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "astro": "^7.4.14",
+    "d3-contour": "^4.0.3",
+    "minisearch": "^7.2.0"
+  }
+}

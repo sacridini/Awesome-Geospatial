@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import EntryRow from '../../components/EntryRow.astro';
+import { byName, entriesIn, findEntryByName, href, sectionById, tasks, type Entry } from '../../lib/data';
+
+export function getStaticPaths() {
+  return tasks.map((t) => ({ params: { id: t.id }, props: { task: t } }));
+}
+const { task } = Astro.props;
+
+const tools: Entry[] = [];
+for (const name of task.tools) {
+  const e = findEntryByName(name);
+  if (!e) { console.warn(`[tasks] "${task.id}": tool "${name}" not found in the list, skipped`); continue; }
+  if (!tools.includes(e)) tools.push(e);
+}
+
+const targets = task.targets.map((t) => {
+  const section = sectionById.get(t.section);
+  if (!section) { console.warn(`[tasks] "${task.id}": unknown section "${t.section}"`); return null; }
+  const sub = t.subsection ? section.subsections.find((s) => s.id === t.subsection) : undefined;
+  if (t.subsection && !sub) console.warn(`[tasks] "${task.id}": unknown subsection "${t.subsection}" in ${t.section}`);
+  return { section, sub, href: href(`${section.id}/${sub ? `#s-${sub.id}` : ''}`) };
+}).filter((t) => t !== null);
+
+const first = targets[0];
+let more: Entry[] = [];
+if (first) {
+  more = entriesIn(first.section.id, first.sub ? first.sub.id : undefined)
+    .filter((e) => !tools.includes(e))
+    .sort(byName)
+    .slice(0, 30);
+}
+const moreTitle = first ? (first.sub?.title ?? first.section.title) : '';
+---
+<Base title={task.title} description={`Tools for the task "${task.title}": ${tools.slice(0, 4).map((t) => t.name).join(', ')} and more.`}>
+  <div class="wrap task-page">
+    <h1>{task.title}</h1>
+    <ul class="task-targets">
+      {targets.map((t) => <li>Browse <a href={t.href}>{t.sub ? `${t.section.title}, ${t.sub.title}` : t.section.title}</a></li>)}
+    </ul>
+    {tools.length > 0 && (
+      <>
+        <h2>Suggested tools</h2>
+        <ul class="entries">{tools.map((e) => <EntryRow entry={e} withId={false} />)}</ul>
+      </>
+    )}
+    {more.length > 0 && (
+      <>
+        <h2>More in {moreTitle}</h2>
+        <ul class="entries">{more.map((e) => <EntryRow entry={e} withId={false} />)}</ul>
+        <p style="margin-top:1rem"><a href={first.href}>See everything in {moreTitle}</a></p>
+      </>
+    )}
+  </div>
+</Base>

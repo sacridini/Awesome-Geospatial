@@ -1,0 +1,39 @@
+---
+import { href, sectionGroups } from '../lib/data';
+const { current } = Astro.props as { current: string };
+---
+<details class="sidebar" id="sidebar" open>
+  <summary>Browse all sections</summary>
+  <nav aria-label="Sections">
+    {sectionGroups.map((g) => (
+      <div class="side-group">
+        <h2>{g.label}</h2>
+        <ul>
+          {g.sections.map((s) => (
+            <li>
+              <a class="side-link" href={href(`${s.id}/`)} aria-current={s.id === current ? 'page' : undefined}>
+                <span>{s.title}</span><span class="num">{s.count}</span>
+              </a>
+              {s.subsections.length > 0 && (
+                <ul class="side-sub">
+                  {s.subsections.map((ss) => (
+                    <li><a class="side-link" href={href(`${s.id}/#s-${ss.id}`)}><span>{ss.title}</span><span class="num">{ss.count}</span></a></li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </nav>
+</details>
+
+<script>
+  const d = document.getElementById('sidebar') as HTMLDetailsElement;
+  const mq = matchMedia('(max-width: 56rem)');
+  const apply = () => { d.open = !mq.matches; };
+  apply();
+  mq.addEventListener('change', apply);
+  d.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'nearest' });
+</script>

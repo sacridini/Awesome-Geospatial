@@ -1,0 +1,5 @@
+node_modules/
+.cache/
+dist/
+.astro/
+src/data/entries.json

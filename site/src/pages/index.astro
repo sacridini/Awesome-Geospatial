@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import { entries, href, sectionGroups, sections, tasks } from '../lib/data';
+import { buildRelief } from '../lib/relief';
+
+const relief = buildRelief(sections);
+const total = entries.length;
+const levelCount = relief.levels.length;
+const intro = `${total.toLocaleString('en-US')} open tools, libraries, datasets and services for geospatial work, curated on GitHub.`;
+---
+<Base title="Awesome Geospatial: a curated atlas of geospatial tools" description={intro}>
+  <div class="relief">
+    <svg
+      viewBox={`0 0 ${relief.width} ${relief.height}`}
+      preserveAspectRatio="xMidYMid slice"
+      role="group"
+      aria-label="Relief map of the list: each hill is a topic, and taller hills have more entries. Every section is also listed in the atlas index below."
+    >
+      <g role="img" aria-label="Contour lines">
+        {relief.levels.map((l, i) => (
+          <path class:list={['contour', l.index && 'index']} d={l.d} pathLength="1" style={`--i:${i}`} />
+        ))}
+      </g>
+      {relief.hills.map((h) => (
+        <g class="hill">
+          {h.rings.map((d) => <path class="ring" d={d} />)}
+          {h.wide && (
+            <g class="labels-wide">
+              <a href={href(`${h.id}/`)} aria-label={`${h.title}, ${h.count} entries`}>
+                <text class="hill-label" x={h.wide.x} y={h.wide.y} font-size={h.wide.fs}>{h.label}</text>
+              </a>
+            </g>
+          )}
+          {h.narrow && (
+            <g class="labels-narrow">
+              <a href={href(`${h.id}/`)} aria-label={`${h.title}, ${h.count} entries`}>
+                <text class="hill-label" x={h.narrow.x} y={h.narrow.y} font-size={h.narrow.fs}>{h.label}</text>
+              </a>
+            </g>
+          )}
+        </g>
+      ))}
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <section class="intro">
+      <h1>{intro}</h1>
+      <form class="big-search" role="search" action={href('search/')} method="get">
+        <label class="visually-hidden" for="home-q">Search the list</label>
+        <input class="field" id="home-q" name="q" type="search" placeholder="Try lidar, SAM, or phenology" autocomplete="off" />
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </section>
+
+    <section class="block" aria-labelledby="tasks-h">
+      <h2 id="tasks-h">What do you want to do?</h2>
+      <p class="hint">Pick a task and see the tools that fit. <a href={href('tasks/')}>All tasks on one page</a>.</p>
+      <ul class="task-list">
+        {tasks.map((t) => <li><a href={href(`tasks/${t.id}/`)}>{t.title}</a></li>)}
+      </ul>
+    </section>
+
+    <section class="block" aria-labelledby="index-h">
+      <h2 id="index-h">Atlas index</h2>
+      {sectionGroups.map((g) => (
+        <div class="index-group">
+          <h3>{g.label}</h3>
+          <ul class="index-list">
+            {g.sections.map((s) => (
+              <li>
+                <div class="leader"><a href={href(`${s.id}/`)}>{s.title}</a><span class="fill" aria-hidden="true"></span><span class="num">{s.count}</span></div>
+                {s.subsections.length > 0 && (
+                  <ul class="index-sub">
+                    {s.subsections.map((ss) => (
+                      <li class="leader"><a href={href(`${s.id}/#s-${ss.id}`)}>{ss.title}</a><span class="fill" aria-hidden="true"></span><span class="num">{ss.count}</span></li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  </div>
+</Base>

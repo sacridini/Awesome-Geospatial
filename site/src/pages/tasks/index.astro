@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import { href, tasks } from '../../lib/data';
+---
+<Base title="Tasks" description="Common geospatial jobs, each with a short list of tools that fit.">
+  <div class="wrap task-page">
+    <h1>What do you want to do?</h1>
+    <p class="hint">{tasks.length} tasks, each with suggested tools from the list.</p>
+    <ul class="task-list" style="margin-top:1.5rem">
+      {tasks.map((t) => <li><a href={href(`tasks/${t.id}/`)}>{t.title}</a></li>)}
+    </ul>
+  </div>
+</Base>
