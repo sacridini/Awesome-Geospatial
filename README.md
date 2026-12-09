@@ -1788,6 +1788,7 @@ for geospatial and tabular data.
 
 ## References and other awesome lists
 
+* [Awesome AECO](https://github.com/awesome-aeco/Awesome-AECO) - Open-source tools for architecture, engineering, construction and operations, including BIM, IFC, CAD, GIS and 3D Tiles.
 * [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision)
 * [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision)
 * [Awesome DEM](https://github.com/DahnJ/Awesome-DEM) - Overview of Digital Elevation Model (DEM) datasets.
