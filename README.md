@@ -11,6 +11,11 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
   - [Image Classification \& DIP Software](#image-classification--dip-software)
   - [Geographic Information System](#geographic-information-system)
   - [Web Map Development](#web-map-development)
+    - [Mapping Libraries](#mapping-libraries)
+    - [Plugins and Extensions](#plugins-and-extensions)
+    - [Framework Components](#framework-components)
+    - [Vendor SDKs and API Clients](#vendor-sdks-and-api-clients)
+    - [Applications and Frameworks](#applications-and-frameworks)
   - [Web Map Server](#web-map-server)
   - [Radar](#radar)
   - [Lidar](#lidar)
@@ -27,12 +32,21 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
     - [Land Change Simulation](#land-change-simulation)
     - [Conservation Planning and Ecosystem Services](#conservation-planning-and-ecosystem-services)
   - [Time Series Analysis](#time-series-analysis)
+    - [Change Detection and Trends](#change-detection-and-trends)
+    - [Phenology and Smoothing](#phenology-and-smoothing)
+    - [Classification and Deep Learning](#classification-and-deep-learning)
+    - [Platforms and Toolkits](#platforms-and-toolkits)
+    - [Extraction and Visualization](#extraction-and-visualization)
   - [Libraries](#libraries)
   - [PaaS - Platform as a Service](#paas---platform-as-a-service)
   - [SaaS - Software as a Service](#saas---software-as-a-service)
   - [DaaS - Data as a Service](#daas---data-as-a-service)
   - [Google Earth Engine](#google-earth-engine)
   - [Deep Learning](#deep-learning)
+    - [Frameworks and Libraries](#frameworks-and-libraries)
+    - [Segment Anything and GIS Plugins](#segment-anything-and-gis-plugins)
+    - [Models and Applications](#models-and-applications)
+    - [Data Preparation and Labeling](#data-preparation-and-labeling)
   - [MCP Servers](#mcp-servers)
   - [Agent Skills](#agent-skills)
   - [C](#c)
@@ -71,6 +85,12 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
   - [Tools](#tools)
   - [Cheat sheets](#cheat-sheets)
   - [Data Sources](#data-sources)
+    - [Satellite and Aerial Imagery](#satellite-and-aerial-imagery)
+    - [Elevation and Hydrography](#elevation-and-hydrography)
+    - [Base Data and Boundaries](#base-data-and-boundaries)
+    - [Population, Socioeconomic and Infrastructure](#population-socioeconomic-and-infrastructure)
+    - [Climate, Environment and Biodiversity](#climate-environment-and-biodiversity)
+    - [Machine Learning Datasets](#machine-learning-datasets)
   - [Resources](#resources)
     - [Icons](#icons)
     - [Color Advice](#color-advice)
@@ -175,9 +195,28 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
 
 ## Web Map Development
 
-* [angular-azure-maps](https://github.com/Acaisoft/angular-azure-maps) - Angular 6 Azure Maps is a wrapped MS Azure Map on Angular.
-* [ArcGIS JS App Generator](https://github.com/odoe/generator-arcgis-js-app) - This is a yeoman generator for ArcGIS API for JavaScript applications.
-* [ArcGIS REST JS](https://github.com/Esri/arcgis-rest-js) - Compact, modular JavaScript wrappers for the ArcGIS REST API that run in Node.js and modern browsers.
+### Mapping Libraries
+
+* [Bertin.js](https://github.com/riatelab/bertin) - A JavaScript library for visualizing geospatial data and make thematic maps for the web.
+* [CesiumJS](https://cesium.com/platform/cesiumjs/) - An open-source JavaScript library for world-class 3D globes and maps.
+* [d3-geo](https://github.com/d3/d3-geo) - A library for creating maps based on D3.js.
+* [datamaps](https://github.com/markmarkoh/datamaps) - Customizable map visualizations in one file.
+* [deck.gl](https://deck.gl) - A WebGL-powered framework for visual exploratory data analysis of large datasets.
+* [globe.gl](https://github.com/vasturiano/globe.gl) - This library is a convenience wrapper around the three-globe plugin, using ThreeJS/WebGL for 3D rendering.
+* [gridviz](https://github.com/eurostat/gridviz) - A package for visualizing gridded data.
+* [L7](https://github.com/antvis/L7) - Large-scale WebGL-powered Geospatial Data Visualization By Ant Financial
+* [Leaflet](http://leafletjs.com/) - Open-Source JavaScript Library for Mobile-Friendly Interactive Maps.
+* [Mapbox GL JS](https://www.mapbox.com/mapbox-gl-js/api/) - Mapbox GL JS is a JavaScript library that uses WebGL to render interactive maps from vector tiles and Mapbox styles.
+* [MapLibre GL](https://github.com/maplibre/maplibre-gl-js) - Is a community led fork derived from Mapbox GL JS prior to their switch to a non-OSS license.
+* [MapTalks.js](https://github.com/maptalks/maptalks.js) - An open-source JavaScript library for integrated 2D/3D maps.
+* [Mapzen Tangram](https://github.com/tangrams/tangram) - JavaScript library for rendering 2D & 3D maps live in a web browser with WebGL, supports MVT, GeoJSON, TopoJSON.
+* [OpenGlobus](https://www.openglobus.org/) - A javascript library designed to display interactive 3d maps and planets with map tiles, imagery and vector data, markers and 3d objects. It uses the WebGL technology, open source and completely free.
+* [OpenLayers](http://openlayers.org/) - High-performance, feature-packed library for creating interactive maps on the web.
+* [VectorAtlas](https://vectoratlas.menelabs.com/) - Free, 80KB SVG world map with one path per country, id-keyed by ISO 3166-1 alpha-2 code, ready for choropleths.
+* [Wrld.js](https://github.com/wrld3d/wrld.js/) - Animated 3D city maps based on Leaflet.
+
+### Plugins and Extensions
+
 * [azure-maps-animations](https://github.com/Azure-Samples/azure-maps-animations) - A rich library of animations for use with the Azure Maps Web SDK.
 * [azure-maps-fullscreen-control](https://github.com/Azure-Samples/azure-maps-fullscreen-control) - An Azure Maps Web SDK module that provides a control to display the map in fullscreen mode.
 * [azure-maps-geolocation-control](https://github.com/Azure-Samples/azure-maps-geolocation-control) - An Azure Maps Web SDK module that provides a control that uses the browser's geolocation API to locate the user on the map.
@@ -186,48 +225,43 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
 * [azure-maps-services-ui](https://github.com/Azure-Samples/azure-maps-services-ui) - A set of web UI controls that wrap the Azure Maps REST services.
 * [azure-maps-swipe-map](https://github.com/Azure-Samples/azure-maps-swipe-map) - A module for the Azure Maps Web SDK that allows swiping between two overlapping maps, ideal for comparing two overlapping data sets.
 * [azure-maps-sync-maps](https://github.com/Azure-Samples/azure-maps-sync-maps) - An Azure Maps Web SDK module that synchronizes the cameras of two or more maps.
-* [Bertin.js](https://github.com/riatelab/bertin) - A JavaScript library for visualizing geospatial data and make thematic maps for the web.
-* [CesiumJS](https://cesium.com/platform/cesiumjs/) - An open-source JavaScript library for world-class 3D globes and maps.
-* [CMV - The Configurable Map Viewer](https://github.com/cmv/cmv-app) - CMV is a community-supported open source mapping framework. CMV works with the Esri JavaScript API, ArcGIS Server, ArcGIS Online and more.
-* [d3-geo](https://github.com/d3/d3-geo) - A library for creating maps based on D3.js.
 * [d3-geo-projection](https://github.com/d3/d3-geo-projection) - Extended geographic projections for d3-geo.
 * [d3-geo-voronoi](https://github.com/Fil/d3-geo-voronoi) - Voronoi diagrams and Delaunay triangulation for the sphere.
-* [datamaps](https://github.com/markmarkoh/datamaps) - Customizable map visualizations in one file.
-* [deck.gl](https://deck.gl) - A WebGL-powered framework for visual exploratory data analysis of large datasets.
 * [Flare Cluster Layer](https://github.com/nickcam/FlareClusterLayer) - ArcGIS javascript custom graphics layer. Creates clusters and creates flares for clusters.
 * [geojson-vt](https://github.com/mapbox/geojson-vt) - A highly efficient JavaScript library for slicing GeoJSON data into vector tiles on the fly.
-* [GeoNode](http://geonode.org/) - A web-based application and platform for developing geospatial information systems (GIS) and for deploying spatial data infrastructures (SDI).
 * [geowright](https://github.com/geowright/geowright) - Playwright testing for MapLibre GL JS web maps: query rendered features, assert on them, and click or drag through real input.
-* [globe.gl](https://github.com/vasturiano/globe.gl) - This library is a convenience wrapper around the three-globe plugin, using ThreeJS/WebGL for 3D rendering.
 * [Google Maps API Polyline String Decoder](https://github.com/geodav-tech/decode-google-maps-polyline) - Function that will convert encoded polyline strings (as returned by the Google Maps API) into a list of lat/lon pairs.
-* [gridviz](https://github.com/eurostat/gridviz) - A package for visualizing gridded data.
-* [HERE maps API](https://developer.here.com/develop/javascript-api) - Build web applications with feature-rich and customizable HERE maps.
-* [Honua SDK JS](https://github.com/honua-io/honua-sdk-js) - TypeScript geospatial client for ArcGIS/Esri GeoServices, OGC API, WFS, WMS/WMTS, STAC, OData, and GeoParquet with a MapLibre runtime and an ArcGIS migration codemod. [Example](https://honua-io.github.io/honua-sdk-js/guides/quickstart.html)
-* [L7](https://github.com/antvis/L7) - Large-scale WebGL-powered Geospatial Data Visualization By Ant Financial
-* [Leaflet](http://leafletjs.com/) - Open-Source JavaScript Library for Mobile-Friendly Interactive Maps.
 * [Leaflet.MapboxVectorTile](https://github.com/SpatialServer/Leaflet.MapboxVectorTile) - A Leaflet Plugin that renders Mapbox Vector Tiles on HTML5 Canvas.
-* [LuciadRIA](https://www.octave.com/products/geospatial-intelligence/alto/alto-browser) - A JavaScript library for 3D globes and maps, with support for military symbology and desktop-like performance
 * [Map Forecast API](https://github.com/windycom/API) - Simple-to-use library based on Leaflet 1.4.x. It allows you to show wind maps.
-* [Mapbox GL JS](https://www.mapbox.com/mapbox-gl-js/api/) - Mapbox GL JS is a JavaScript library that uses WebGL to render interactive maps from vector tiles and Mapbox styles.
-* [mapcn-vue](https://mapcn-vue.geoql.in) - shadcn-vue registry of MapLibre map components for Vue 3 and Nuxt, with 110+ live examples.
-* [MapLibre GL](https://github.com/maplibre/maplibre-gl-js) - Is a community led fork derived from Mapbox GL JS prior to their switch to a non-OSS license.
-* [MapLineDraw](https://github.com/patrsc/MapLineDraw) - An open source web application for drawing smooth curves (splines) on a map, suitable for sketching or measuring railway lines or roads.
-* [MapTalks.js](https://github.com/maptalks/maptalks.js) - An open-source JavaScript library for integrated 2D/3D maps.
-* [Mapzen Tangram](https://github.com/tangrams/tangram) - JavaScript library for rendering 2D & 3D maps live in a web browser with WebGL, supports MVT, GeoJSON, TopoJSON.
 * [Ol-ext](https://viglino.github.io/ol-ext/) - Cool extensions for OpenLayers (ol) - animated clusters, CSS popup, Font Awesome symbol renderer, charts for statistical map (pie/bar), layer switcher, wikipedia layer, animations, canvas filters.
-* [OpenGlobus](https://www.openglobus.org/) - A javascript library designed to display interactive 3d maps and planets with map tiles, imagery and vector data, markers and 3d objects. It uses the WebGL technology, open source and completely free.
-* [OpenLayers](http://openlayers.org/) - High-performance, feature-packed library for creating interactive maps on the web.
-* [Oskari](https://oskari.org/) - Framework for easily building multipurpose web mapping applications utilizing distributed Spatial Data Infrastructures like INSPIRE.
-* [Pharos AI](https://conflicts.app) - Open-source real-time intelligence dashboard for geopolitical conflict tracking with interactive geospatial visualization.
+
+### Framework Components
+
+* [angular-azure-maps](https://github.com/Acaisoft/angular-azure-maps) - Angular 6 Azure Maps is a wrapped MS Azure Map on Angular.
+* [mapcn-vue](https://mapcn-vue.geoql.in) - shadcn-vue registry of MapLibre map components for Vue 3 and Nuxt, with 110+ live examples.
 * [react-azure-maps](https://github.com/Azure/react-azure-maps) - React Wrapper for azure-maps-control.
 * [react-simple-maps](https://github.com/zcreativelabs/react-simple-maps) - An SVG mapping component library for React, built on top of d3-geo.
-* [TerriaJS](https://github.com/TerriaJS/terriajs) - A library for building rich, web-based geospatial data explorers.
-* [titiler](https://github.com/developmentseed/titiler) - A dynamic Web Map tile server.
 * [v-mapbox](https://github.com/vinayakkulkarni/v-mapbox) - Vue.js wrapper for `mapbox-gl-js`.
 * [v-maplibre](https://github.com/geoql/v-maplibre) - Vue 3 components for MapLibre GL JS: layers, markers, controls and deck.gl overlays.
-* [VectorAtlas](https://vectoratlas.menelabs.com/) - Free, 80KB SVG world map with one path per country, id-keyed by ISO 3166-1 alpha-2 code, ready for choropleths.
 * [vue-azure-maps](https://github.com/rickyruiz/vue-azure-maps) - Integrate Azure Maps in your Vue application.
-* [Wrld.js](https://github.com/wrld3d/wrld.js/) - Animated 3D city maps based on Leaflet.
+
+### Vendor SDKs and API Clients
+
+* [ArcGIS JS App Generator](https://github.com/odoe/generator-arcgis-js-app) - This is a yeoman generator for ArcGIS API for JavaScript applications.
+* [ArcGIS REST JS](https://github.com/Esri/arcgis-rest-js) - Compact, modular JavaScript wrappers for the ArcGIS REST API that run in Node.js and modern browsers.
+* [HERE maps API](https://developer.here.com/develop/javascript-api) - Build web applications with feature-rich and customizable HERE maps.
+* [Honua SDK JS](https://github.com/honua-io/honua-sdk-js) - TypeScript geospatial client for ArcGIS/Esri GeoServices, OGC API, WFS, WMS/WMTS, STAC, OData, and GeoParquet with a MapLibre runtime and an ArcGIS migration codemod. [Example](https://honua-io.github.io/honua-sdk-js/guides/quickstart.html)
+* [LuciadRIA](https://www.octave.com/products/geospatial-intelligence/alto/alto-browser) - A JavaScript library for 3D globes and maps, with support for military symbology and desktop-like performance
+
+### Applications and Frameworks
+
+* [CMV - The Configurable Map Viewer](https://github.com/cmv/cmv-app) - CMV is a community-supported open source mapping framework. CMV works with the Esri JavaScript API, ArcGIS Server, ArcGIS Online and more.
+* [GeoNode](http://geonode.org/) - A web-based application and platform for developing geospatial information systems (GIS) and for deploying spatial data infrastructures (SDI).
+* [MapLineDraw](https://github.com/patrsc/MapLineDraw) - An open source web application for drawing smooth curves (splines) on a map, suitable for sketching or measuring railway lines or roads.
+* [Oskari](https://oskari.org/) - Framework for easily building multipurpose web mapping applications utilizing distributed Spatial Data Infrastructures like INSPIRE.
+* [Pharos AI](https://conflicts.app) - Open-source real-time intelligence dashboard for geopolitical conflict tracking with interactive geospatial visualization.
+* [TerriaJS](https://github.com/TerriaJS/terriajs) - A library for building rich, web-based geospatial data explorers.
+
 
 ## Web Map Server
 
@@ -247,6 +281,7 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
 * [Terracotta](https://github.com/DHI/terracotta) - A light-weight, versatile XYZ tile server. MIT-licensed, pure Python, serving Cloud-Optimized GeoTIFF (COG).
 * [THREDDS](https://github.com/Unidata/tds) - The THREDDS Data Server (TDS) is a web server that provides metadata and data access for scientific data sets, using OPeNDAP, OGC WCS, HTTP, and other data access protocols.
 * [tileserver-rs](https://github.com/vinayakkulkarni/tileserver-rs) - Tile server in one Rust binary: vector tiles from PMTiles, MBTiles and PostGIS, raster tiles from COG, DEM and STAC, server-side map rendering with MapLibre Native, OGC API Features and an optional MCP server.
+* [titiler](https://github.com/developmentseed/titiler) - A dynamic Web Map tile server.
 * [utilery](https://github.com/tilery/utilery) - Micro vector tile manufacturing from PostGIS.
 * [Zoo Project WPS](http://www.zoo-project.org/) - A WPS (Web Processing Service) implementation written in C, Python and JavaScript. It is an open source platform which implements the WPS 1.0.0 and WPS 2.0.0 standards edited by the Open Geospatial Consortium (OGC). It provides a developer-friendly framework for creating and chaining WPS compliant Web Services.
 
@@ -432,40 +467,55 @@ with GNSS (global navigation satellite system).
 
 ## Time Series Analysis
 
+### Change Detection and Trends
+
 * [bfast](https://github.com/bfast2/bfast) - R package that detects and characterizes abrupt changes in the trend and seasonal components of time series, such as satellite image time series.
 * [CCDC](https://github.com/GERSL/CCDC) - Algorithm developed for Continuous Change Detection and Classification (CCDC) of land cover using all available Landsat data.
-* [CoastSat](https://github.com/kvos/CoastSat) - CoastSat is an open-source software toolkit written in Python that enables users to obtain time-series of shoreline position at any coastline worldwide from 30+ years (and growing) of publicly available satellite imagery.
 * [CODED](https://github.com/bullocke/coded) - Continuous Degradation Detection: maps forest degradation and deforestation from Landsat time series on Google Earth Engine.
 * [COLD](https://github.com/GERSL/COLD) - Algorithm for COntinuous monitoring of Land Disturbance (COLD) using Landsat time series.
-* [CometTS](https://github.com/CosmiQ/CometTS) - Comet Time Series Toolset for working with a time-series of remote sensing imagery and user defined polygons.
-* [dtwSat](https://github.com/vwmaus/dtwSat) - Time-Weighted Dynamic Time Warping for satellite image time series analysis.
-* [ee-rgb-timeseries](https://github.com/jdbcode/ee-rgb-timeseries) - Earth Engine JS module to color time series chart points as stretched 3-band RGB.
-* [FORCE](https://github.com/davidfrantz/force) - Framework for Operational Radiometric Correction for Environmental monitoring: Landsat and Sentinel-2 processing to analysis-ready data cubes, with time series analysis, spectral-temporal metrics and land surface phenology.
 * [gee-ccdc-tools](https://github.com/parevalo/gee-ccdc-tools) - Tools and Earth Engine apps to inspect and use the outputs of the CCDC algorithm.
-* [Janus](https://sacridini.github.io/janus/) - Desktop program to explore, analyse and validate raster time series and data cubes: change detection (LandTrendr, CCDC, BFAST and more), deep learning classification and sample-based accuracy assessment.
-* [landsat-extract-gee](https://github.com/loicdtx/landsat-extract-gee) - Get Landsat surface reflectance time-series from google earth engine.
-* [LandsatTS](https://github.com/logan-berner/LandsatTS) - An R package to facilitate retrieval, cleaning, cross-calibration, and phenological modeling of Landsat time-series data.
 * [LandTrendr (LT-GEE)](https://github.com/eMapR/LT-GEE) - Google Earth Engine implementation of LandTrendr (Landsat-based Detection of Trends in Disturbance and Recovery), a spectral-temporal segmentation algorithm that maps disturbance and recovery.
 * [LT-ChangeDB](https://github.com/eMapR/LT-ChangeDB) - Scripts to extract spectral change information from LandTrendr data to a geodatabase.
 * [nrt](https://github.com/ec-jrc/nrt) - Python package from the JRC for near real-time monitoring of disturbances on satellite image time series.
-* [phenofit](https://github.com/eco-hydro/phenofit) - A state-of-the-art Vegetation Phenology extraction package.
-* [PhenoloPy](https://github.com/lewistrotter/PhenoloPy) - Python tool that extracts vegetation phenology metrics, such as start, peak and end of season, from satellite time series.
-* [phenopix](https://cran.r-project.org/web/packages/phenopix/index.html) - A collection of functions to process digital images, depict greenness index trajectories and extract relevant phenological stages.
-* [Presto](https://github.com/nasaharvest/presto) - Lightweight, Pre-trained Transformers for Remote Sensing Timeseries.
-* [PSE-TAE](https://github.com/VSainteuf/pytorch-psetae) - PyTorch implementation of the Pixel-Set Encoder and Temporal Attention Encoder for satellite image time series classification.
 * [pyxccd](https://github.com/Remote-Sensing-of-Land-Resource-Lab/pyxccd) - Python library for continuous change detection with a C core: COLD and the near real-time S-CCD algorithm.
 * [Rbeast](https://github.com/zhaokg/Rbeast) - Bayesian change point detection and time series decomposition (BEAST) for R, Python and MATLAB.
 * [remotePARTS](https://github.com/morrowcj/remotePARTS) - R package that tests map-scale hypotheses about trends in large remote sensing time series with partitioned spatio-temporal autoregression (PARTS).
+
+### Phenology and Smoothing
+
+* [LandsatTS](https://github.com/logan-berner/LandsatTS) - An R package to facilitate retrieval, cleaning, cross-calibration, and phenological modeling of Landsat time-series data.
+* [phenofit](https://github.com/eco-hydro/phenofit) - A state-of-the-art Vegetation Phenology extraction package.
+* [PhenoloPy](https://github.com/lewistrotter/PhenoloPy) - Python tool that extracts vegetation phenology metrics, such as start, peak and end of season, from satellite time series.
+* [phenopix](https://cran.r-project.org/web/packages/phenopix/index.html) - A collection of functions to process digital images, depict greenness index trajectories and extract relevant phenological stages.
 * [rHarmonics](https://github.com/MBalthasar/rHarmonics/) - R package for harmonic modelling of time-series data.
-* [rtsVis](https://github.com/JohMast/rtsVis) - A lightweight R package to visualize large raster time series, building on a fast temporal interpolation core.
-* [sankee](https://github.com/aazuspan/sankee) - Visualize classified time series data with interactive Sankey plots in Google Earth Engine.
-* [sits](https://github.com/e-sensing/sits) - Satellite image time series package for R.
+* [TIMESAT](https://web.nateko.lu.se/timesat/timesat.asp?cat=0) - TIMESAT is a software package for analysing time-series of satellite sensor data.
+
+### Classification and Deep Learning
+
+* [dtwSat](https://github.com/vwmaus/dtwSat) - Time-Weighted Dynamic Time Warping for satellite image time series analysis.
+* [Presto](https://github.com/nasaharvest/presto) - Lightweight, Pre-trained Transformers for Remote Sensing Timeseries.
+* [PSE-TAE](https://github.com/VSainteuf/pytorch-psetae) - PyTorch implementation of the Pixel-Set Encoder and Temporal Attention Encoder for satellite image time series classification.
 * [TempCNN](https://github.com/charlotte-pel/temporalCNN) - Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series.
 * [TESSERA](https://github.com/ucam-eo/tessera) - Foundation model that turns Sentinel-1 and Sentinel-2 time series into per-pixel embeddings for mapping and classification.
-* [TIMESAT](https://web.nateko.lu.se/timesat/timesat.asp?cat=0) - TIMESAT is a software package for analysing time-series of satellite sensor data.
 * [TSViT](https://github.com/michaeltrs/DeepSatModels) - Temporo-Spatial Vision Transformer for satellite image time series segmentation and classification, with other deep learning models for remote sensing.
 * [U-TAE](https://github.com/VSainteuf/utae-paps) - PyTorch implementation of U-TAE and PaPs for semantic and panoptic segmentation of satellite image time series, including the L-TAE temporal encoder.
+
+### Platforms and Toolkits
+
+* [CoastSat](https://github.com/kvos/CoastSat) - CoastSat is an open-source software toolkit written in Python that enables users to obtain time-series of shoreline position at any coastline worldwide from 30+ years (and growing) of publicly available satellite imagery.
+* [CometTS](https://github.com/CosmiQ/CometTS) - Comet Time Series Toolset for working with a time-series of remote sensing imagery and user defined polygons.
+* [FORCE](https://github.com/davidfrantz/force) - Framework for Operational Radiometric Correction for Environmental monitoring: Landsat and Sentinel-2 processing to analysis-ready data cubes, with time series analysis, spectral-temporal metrics and land surface phenology.
+* [Janus](https://sacridini.github.io/janus/) - Desktop program to explore, analyse and validate raster time series and data cubes: change detection (LandTrendr, CCDC, BFAST and more), deep learning classification and sample-based accuracy assessment.
+* [sits](https://github.com/e-sensing/sits) - Satellite image time series package for R.
 * [Zeit](https://sacridini.github.io/zeit-cdts/) - Python library with a Rust core for change detection and time series analysis of Earth observation data cubes: CCDC, LandTrendr, BFAST, TWDTW, phenology and more.
+
+### Extraction and Visualization
+
+* [ee-rgb-timeseries](https://github.com/jdbcode/ee-rgb-timeseries) - Earth Engine JS module to color time series chart points as stretched 3-band RGB.
+* [landsat-extract-gee](https://github.com/loicdtx/landsat-extract-gee) - Get Landsat surface reflectance time-series from google earth engine.
+* [rtsVis](https://github.com/JohMast/rtsVis) - A lightweight R package to visualize large raster time series, building on a fast temporal interpolation core.
+* [sankee](https://github.com/aazuspan/sankee) - Visualize classified time series data with interactive Sankey plots in Google Earth Engine.
+
 
 ## Libraries
 
@@ -570,40 +620,52 @@ with GNSS (global navigation satellite system).
 
 ## Deep Learning
 
-* [AI Agent by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Agent) - QGIS plugin: an AI agent that runs a plain-language GIS task end to end, from finding the data to building the map, with one-click undo.
-* [AI Edit by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Edit) - QGIS plugin for editing aerial and satellite imagery from a text prompt: land cover, building extraction, object removal, flood simulation. Georeferenced output.
-* [AI Segmentation by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Segmentation) - QGIS plugin for point-and-click segmentation of buildings, trees and any object in satellite and drone imagery into vector polygons, with a free CPU-only local mode.
-* [AIDE](https://github.com/microsoft/aerial_wildlife_detection) - Annotation Interface for Data-driven Ecology: Tools for detecting wildlife in aerial images using active learning
-* [AirNet](https://github.com/mathildor/TF-SegNet) - SegNet-like network implemented in TensorFlow to use for segmenting aerial images.
+### Frameworks and Libraries
+
 * [aviary](https://github.com/geospaitial-lab/aviary) - Pythonic Framework for AI Inference on Geospatial Data.
 * [Deep Learning ArcGIS](https://github.com/Esri/deep-learning-frameworks) - Deep Learning Libraries Installers for ArcGIS.
-* [DeepForest](https://github.com/weecology/DeepForest) - Python Package for Tree Crown Detection in Airborne RGB imagery.
 * [eo-learn](https://github.com/sentinel-hub/eo-learn) - Earth observation processing framework for machine learning in Python.
-* [geochips](https://github.com/ngo-binh0108/geochips) - Cut GeoTIFFs and GeoJSON polygons into YOLO or COCO training chips in one command.
-* [Hyperspectral](https://github.com/KGPML/Hyperspectral) - Deep Learning for Land-cover Classification in Hyperspectral Images.
-* [Label Maker](https://github.com/developmentseed/label-maker) - Data Preparation for Satellite Machine Learning.
-* [libtorch-yolov3](https://github.com/walktree/libtorch-yolov3) - A Libtorch implementation of the YOLO v3 object detection algorithm.
-* [LightNet](https://github.com/ansleliu/LightNet) - LightNet: Light-weight Networks for Semantic Image Segmentation (Cityscapes and Mapillary Vistas Dataset)
 * [mmsegmentation](https://github.com/open-mmlab/mmsegmentation) - MMSegmentation is an open source semantic segmentation toolbox based on PyTorch. It is a part of the OpenMMLab project.
 * [Pixel Decoder](https://github.com/Geoyi/pixel-decoder) - A machine learning python package to run deep learning with satellite imagery.
 * [PixelLib](https://github.com/ayoolaolafenwa/PixelLib) - Pixellib is a library for performing segmentation of images. It suports both Semantic Segmentation as Instance Segmentation.
 * [platypus](https://github.com/maju116/rplatypus) - R package for object detection and image segmentation.
 * [Raster Vision](https://github.com/azavea/raster-vision) - An open source framework for deep learning on satellite and aerial imagery.
+* [Solaris](https://github.com/cosmiq/solaris) - CosmiQ Works Geospatial Machine Learning Analysis Toolkit.
+* [TorchGeo](https://github.com/torchgeo/torchgeo) - TorchGeo is a PyTorch domain library, similar to torchvision, that provides datasets, transforms, samplers, and pre-trained models specific to geospatial data.
+* [TorchSat](https://github.com/sshuair/torchsat) - TorchSat is an open-source PyTorch framework for satellite imagery analysis.
+* [tsl](https://github.com/TorchSpatiotemporal/tsl) - PyTorch library for processing spatiotemporal data.
+
+### Segment Anything and GIS Plugins
+
+* [AI Agent by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Agent) - QGIS plugin: an AI agent that runs a plain-language GIS task end to end, from finding the data to building the map, with one-click undo.
+* [AI Edit by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Edit) - QGIS plugin for editing aerial and satellite imagery from a text prompt: land cover, building extraction, object removal, flood simulation. Georeferenced output.
+* [AI Segmentation by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Segmentation) - QGIS plugin for point-and-click segmentation of buildings, trees and any object in satellite and drone imagery into vector polygons, with a free CPU-only local mode.
 * [SamGIS](https://github.com/trincadev/samgis-be) - Image Segmentation machine learning based (Segment Anything by Meta - Facebook) applied to GIS and geo data also with GPU requirements. A Segment Anything HuggingFace demo [here](https://huggingface.co/spaces/aletrn/samgis) and an HuggingFace [demo](https://huggingface.co/spaces/aletrn/samgis-lisa-on-cuda) with natural language-based image segmentation capabilities via [LISA](https://github.com/JIA-Lab-research/LISA).
 * [segment-geospatial](https://github.com/opengeos/segment-geospatial) - Meta AI' Segment Anything Model (SAM) for Geospatial Data
+
+### Models and Applications
+
+* [AirNet](https://github.com/mathildor/TF-SegNet) - SegNet-like network implemented in TensorFlow to use for segmenting aerial images.
+* [DeepForest](https://github.com/weecology/DeepForest) - Python Package for Tree Crown Detection in Airborne RGB imagery.
+* [Hyperspectral](https://github.com/KGPML/Hyperspectral) - Deep Learning for Land-cover Classification in Hyperspectral Images.
+* [libtorch-yolov3](https://github.com/walktree/libtorch-yolov3) - A Libtorch implementation of the YOLO v3 object detection algorithm.
+* [LightNet](https://github.com/ansleliu/LightNet) - LightNet: Light-weight Networks for Semantic Image Segmentation (Cityscapes and Mapillary Vistas Dataset)
 * [sentinel-tree-cover](https://github.com/wri/sentinel-tree-cover) - Image segmentations of trees outside forest.
 * [ShelfNet](https://github.com/juntang-zhuang/ShelfNet) - Implementation of a CNN model for real-time semantic segmentation.
 * [SIMRDWN](https://github.com/avanetten/simrdwn) - The Satellite Imagery Multiscale Rapid Detection with Windowed Networks (SIMRDWN) codebase combines some of the leading object detection algorithms into a unified framework designed to detect objects both large and small in overhead imagery.
 * [SNIPER](https://github.com/mahyarnajibi/SNIPER) - SNIPER is an efficient multi-scale object detection algorithm.
-* [Solaris](https://github.com/cosmiq/solaris) - CosmiQ Works Geospatial Machine Learning Analysis Toolkit.
 * [srcnn](https://github.com/WarrenGreen/srcnn) - Super Resolution for Satellite Imagery.
 * [synapse-sr](https://github.com/SharadhNaidu/synapse-sr) - Super-resolution of Sentinel-2 imagery from 10 m to 2 m that stays consistent with the original measurement, with per-pixel trust maps.
 * [TernausNetV2](https://github.com/ternaus/TernausNetV2) - TernausNetV2: Fully Convolutional Network for Instance Segmentation.
-* [TorchGeo](https://github.com/torchgeo/torchgeo) - TorchGeo is a PyTorch domain library, similar to torchvision, that provides datasets, transforms, samplers, and pre-trained models specific to geospatial data.
-* [TorchSat](https://github.com/sshuair/torchsat) - TorchSat is an open-source PyTorch framework for satellite imagery analysis.
-* [tsl](https://github.com/TorchSpatiotemporal/tsl) - PyTorch library for processing spatiotemporal data.
 * [WaterNet](https://github.com/treigerm/WaterNet) - A convolutional neural network that identifies water in satellite images.
 * [YOLT](https://github.com/avanetten/yolt) - You Only Look Twice: Rapid Multi-Scale Object Detection In Satellite Imagery.
+
+### Data Preparation and Labeling
+
+* [AIDE](https://github.com/microsoft/aerial_wildlife_detection) - Annotation Interface for Data-driven Ecology: Tools for detecting wildlife in aerial images using active learning
+* [geochips](https://github.com/ngo-binh0108/geochips) - Cut GeoTIFFs and GeoJSON polygons into YOLO or COCO training chips in one command.
+* [Label Maker](https://github.com/developmentseed/label-maker) - Data Preparation for Satellite Machine Learning.
+
 
 ## MCP Servers
 
@@ -1749,47 +1811,65 @@ for geospatial and tabular data.
 
 ## Data Sources
 
-* [99 Boundaries](https://99boundaries.com/) - Download or generate maritime and land country boundaries from OpenStreetMap in GeoJSON and other file formats.
-* [AIforEarthDataSets](https://github.com/microsoft/AIforEarthDataSets) - Notebooks and documentation for AI-for-Earth-managed datasets on Azure Open Datasets.
-* [ArcGIS Hub](https://hub.arcgis.com/) - Over 380,000 open datasets.
+### Satellite and Aerial Imagery
+
 * [ASTER Data](https://terra.nasa.gov/data/aster-data) - Download ASTER data.
-* [Callisto Generated Datasets](https://github.com/Agri-Hub/Callisto-Dataset-Collection) - A list of datasets aiming to enable Artificial Intelligence applications that use Copernicus data.
 * [CBERS on AWS](https://github.com/fredliporace/cbers-on-aws) - Information, tools and data related to the China-Brazil Earth Resources Satellite (CBERS) PDS on AWS.
-* [Cityscapes Dataset](https://www.cityscapes-dataset.com/) -  large-scale dataset that contains a diverse set of stereo video sequences recorded in street scenes from 50 different cities, with high quality pixel-level annotations of 5 000 frames in addition to a larger set of 20 000 weakly annotated frames.
 * [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/) - Sentinel data and services, successor of the Copernicus Open Access Hub (SciHub).
+* [INPE CBERS4A and Amazonia1 Database](https://www.dgi.inpe.br/catalogo/explore) - Download free CBERS 4A and Amazonia 1 images.
+* [INPE Database](http://www.dgi.inpe.br/CDSR/) - Download free satellite data including MODIS, Landsat (1-8), ResourceSat (1-2) and CBERS (2 and 2B) data.
+* [NASA Earth Data](https://search.earthdata.nasa.gov/search) - Search, discover, visualize, refine, and access NASA Earth Observation data in your browser with Earthdata Search.
+* [NASA Earth Observations](https://neo.gsfc.nasa.gov/) - Browse and download satellite data imagery.
+* [OpenAerialMap](https://openaerialmap.org/) - Open service for accessing licensed imagery.
+* [Sentinel 2 AWS](https://registry.opendata.aws/sentinel-2/) - Sentinel 2 data on Amazon S3.
+* [USGS Earth Explorer](http://earthexplorer.usgs.gov/) - Provides online search,metadata export, and data download for earth science data from the archives of the USGS.
+
+### Elevation and Hydrography
+
 * [Copernicus global DEM](https://ec.europa.eu/eurostat/web/gisco/geodata/digital-elevation-model/copernicus#Elevation) - Global elevation tiles.
 * [ETOPO1](https://www.ngdc.noaa.gov/mgg) - 1 arc-minute global relief model of Earth's surface.
-* [European population grids - GISCO](https://ec.europa.eu/eurostat/web/gisco/geodata/grids) - Population figures in grid cells.
+* [HydroSHEDS](https://www.hydrosheds.org/) - Consistent hydrographic data for global applications.
+
+### Base Data and Boundaries
+
+* [99 Boundaries](https://99boundaries.com/) - Download or generate maritime and land country boundaries from OpenStreetMap in GeoJSON and other file formats.
+* [ArcGIS Hub](https://hub.arcgis.com/) - Over 380,000 open datasets.
 * [European Postcodes Point Data](https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units/postal-codes) - Location of postal codes across Europe.
 * [Fotoshi](https://fotoshi.com/) - Crowdsourced photos of places and objects linked to OpenStreetMap and Overture identities, with contributor photos under CC BY 4.0 and GeoJSON and STAC APIs.
-* [GBIF](https://www.gbif.org/) - Open access to biodiversity data.
 * [Geoboundaries](https://www.geoboundaries.org/) - The world's largest open, free political boundaries database.
 * [Geofabrik](http://download.geofabrik.de/) - This is another source of prepared OpenStreetMap data. This distribution is generally built nightly and comes in OSM XML, pbf, and shapefile (for very popular areas) formats.
 * [GeoNames](http://www.geonames.org/) - The GeoNames geographical database covers all countries and contains over eight million place names (cities, postal codes, countries) that are available for download free of charge.
-* [Global Climate Monitor](https://kerdoc.cica.es/) - Global open climate data.
+* [MapTiler Data](https://www.maptiler.com/data/) - Ready-to-use geographic data. The very best of open geospatial data, processed and packaged for your next on-prem project. Available as vector/raster tiles and in GIS formats.
+* [Natural Earth](http://www.naturalearthdata.com/) - This site offers public domain map data sets that contain both raster and vector data.
+* [Overture Maps open data](https://overturemaps.org/download/) - Free and open (CDLA Permissive 2.0) global GeoParquet datasets, updated monthly on AWS S3 and Azure.
+* [TZ Timezone Shapefiles](http://efele.net/maps/tz/world/) - Polygon boundaries of world timezones.
+* [World Atlas TopoJSON](https://github.com/topojson/world-atlas) - Natural Earth's vector data as TopoJSON.
+
+### Population, Socioeconomic and Infrastructure
+
+* [European population grids - GISCO](https://ec.europa.eu/eurostat/web/gisco/geodata/grids) - Population figures in grid cells.
 * [Global power plant database](https://datasets.wri.org/dataset/globalpowerplantdatabase) - Open source database of power plants.
 * [Healthcare Services in Europe](https://ec.europa.eu/eurostat/web/gisco/geodata/basic-services#Healthcare) - Locations of healthcare services in Europe.
-* [HydroSHEDS](https://www.hydrosheds.org/) - Consistent hydrographic data for global applications.
-* [INPE CBERS4A and Amazonia1 Database](https://www.dgi.inpe.br/catalogo/explore) - Download free CBERS 4A and Amazonia 1 images.
-* [INPE Database](http://www.dgi.inpe.br/CDSR/) - Download free satellite data including MODIS, Landsat (1-8), ResourceSat (1-2) and CBERS (2 and 2B) data.
 * [Japan Neighborhoods](https://japanneighborhoods.com) - Free English-language dataset of Tokyo crime statistics covering 5,078 neighborhoods (chōme) across Tokyo 23 wards + Tama area, 7 years (2018-2024, 36,222 records) sourced from Tokyo Metropolitan Police open data. Includes interactive Leaflet crime map, safety grading (A+ to F), and cost-of-living index. CC BY licensed.
 * [Lifemap](https://lifemap.org.uk) - Life expectancy and healthy life expectancy for every UK council from the Office for National Statistics, with confidence intervals and trends. Free CSV and JSON downloads under the Open Government Licence.
-* [MapTiler Data](https://www.maptiler.com/data/) - Ready-to-use geographic data. The very best of open geospatial data, processed and packaged for your next on-prem project. Available as vector/raster tiles and in GIS formats.
-* [NASA Earth Data](https://search.earthdata.nasa.gov/search) - Search, discover, visualize, refine, and access NASA Earth Observation data in your browser with Earthdata Search.
-* [NASA Earth Observations](https://neo.gsfc.nasa.gov/) - Browse and download satellite data imagery.
-* [Natural Earth](http://www.naturalearthdata.com/) - This site offers public domain map data sets that contain both raster and vector data.
 * [Ookla internet speed data](https://github.com/teamookla/ookla-open-data) - Global network performance metrics.
-* [OpenAerialMap](https://openaerialmap.org/) - Open service for accessing licensed imagery.
-* [Overture Maps open data](https://overturemaps.org/download/) - Free and open (CDLA Permissive 2.0) global GeoParquet datasets, updated monthly on AWS S3 and Azure.
-* [RoadDetections](https://github.com/microsoft/RoadDetections) - Road detections from Microsoft Maps aerial imagery.
-* [Sentinel 2 AWS](https://registry.opendata.aws/sentinel-2/) - Sentinel 2 data on Amazon S3.
-* [Sunshine Atlas](https://sunshineatlas.com/data/) - Open dataset (CC BY 4.0, DOI) of monthly sunshine hours, temperature, rainfall and sea-surface-temperature climate normals for 3,833 destinations worldwide; interactive globe, mirrored on GitHub, Zenodo, Hugging Face and Kaggle.
-* [TZ Timezone Shapefiles](http://efele.net/maps/tz/world/) - Polygon boundaries of world timezones.
-* [USGS Earth Explorer](http://earthexplorer.usgs.gov/) - Provides online search,metadata export, and data download for earth science data from the archives of the USGS.
-* [World Atlas TopoJSON](https://github.com/topojson/world-atlas) - Natural Earth's vector data as TopoJSON.
 * [World Bank](https://www.unccd.int/resources/knowledge-sharing-system/world-banks-open-data) - Free access to global development data.
 * [WorldPop](https://www.worldpop.org/) - Open access spatial demographic datasets.
+
+### Climate, Environment and Biodiversity
+
+* [GBIF](https://www.gbif.org/) - Open access to biodiversity data.
+* [Global Climate Monitor](https://kerdoc.cica.es/) - Global open climate data.
+* [Sunshine Atlas](https://sunshineatlas.com/data/) - Open dataset (CC BY 4.0, DOI) of monthly sunshine hours, temperature, rainfall and sea-surface-temperature climate normals for 3,833 destinations worldwide; interactive globe, mirrored on GitHub, Zenodo, Hugging Face and Kaggle.
 * [ZipCheckup](https://github.com/artakulov/us-water-quality-data) - Free ZIP-level environmental safety data platform covering water quality, air quality, PFAS, radon, lead, flood risk and 11 more verticals across 42K US ZIP codes. Public API, CC BY 4.0.
+
+### Machine Learning Datasets
+
+* [AIforEarthDataSets](https://github.com/microsoft/AIforEarthDataSets) - Notebooks and documentation for AI-for-Earth-managed datasets on Azure Open Datasets.
+* [Callisto Generated Datasets](https://github.com/Agri-Hub/Callisto-Dataset-Collection) - A list of datasets aiming to enable Artificial Intelligence applications that use Copernicus data.
+* [Cityscapes Dataset](https://www.cityscapes-dataset.com/) -  large-scale dataset that contains a diverse set of stereo video sequences recorded in street scenes from 50 different cities, with high quality pixel-level annotations of 5 000 frames in addition to a larger set of 20 000 weakly annotated frames.
+* [RoadDetections](https://github.com/microsoft/RoadDetections) - Road detections from Microsoft Maps aerial imagery.
+
 
 ## Resources
 
