@@ -379,7 +379,6 @@ with GNSS (global navigation satellite system).
 
 
 ## Time Series Analysis
-Tools for analysing time series of satellite imagery: change and disturbance detection, trends, phenology, harmonic modelling and time series classification.
 
 * [bfast](https://github.com/bfast2/bfast) - R package that detects and characterizes abrupt changes in the trend and seasonal components of time series, such as satellite image time series.
 * [CCDC](https://github.com/GERSL/CCDC) - Algorithm developed for Continuous Change Detection and Classification (CCDC) of land cover using all available Landsat data.
