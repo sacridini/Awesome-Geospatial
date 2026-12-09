@@ -162,6 +162,7 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
 * [MicroImages TNTgis](https://www.microimages.com/) - Commercial GIS.
 * [OpenJUMP](http://openjump.org/) - Open source Java GIS.
 * [QGIS](http://www.qgis.org/en/site/) - Cross-platform free and open-source desktop geographic information system.
+* [RustGIS](https://github.com/opengeos/RustGIS) - Fast, free and open-source GIS in pure Rust, native on Windows, macOS and Linux and in the browser through WebAssembly, with scriptable commands and plugins.
 * [SAGA](http://www.saga-gis.org/en/index.html) - SAGA is the abbreviation for System for Automated Geoscientific Analyses.
 * [SM Datum](https://smdatum.com/) - Free browser-based GIS toolkit: format conversion (shapefile/KML/GeoJSON/GeoPackage/DXF), vector analysis, CRS reprojection, raster and hydrology tools, survey calculators. No install or signup.
 * [Smallworld](https://www.gegridsolutions.com/geospatial/catalog/smallworld_core.htm) - Commercial GIS.
@@ -364,6 +365,7 @@ with GNSS (global navigation satellite system).
 * [nlmpy](https://pypi.org/project/nlmpy/) - A Python package to create neutral landscape models.
 * [NLMR](https://github.com/ropensci/NLMR) - R package to simulate neutral landscape models.
 * [PyLandStats](https://github.com/martibosch/pylandstats) - An open-source Pythonic library to compute landscape metrics.
+* [Terraflux](https://github.com/sacridini/terraflux) - Desktop application and command line for landscape ecology: landscape metrics, habitat patterns, connectivity, conservation planning and land change simulation in a visual model builder, from a laptop to a cluster.
 
 
 ## Landscape Modelling
@@ -1086,6 +1088,7 @@ with GNSS (global navigation satellite system).
 * [starfm4py](https://github.com/nmileva/starfm4py) - The STARFM fusion model for Python (image fusion).
 * [Statsmodels](http://statsmodels.sourceforge.net/) - Python module that allows users to explore data, estimate statistical models, and perform statistical tests.
 * [telluric](https://github.com/satellogic/telluric) - telluric is a Python library to manage vector and raster geospatial data in an interactive and easy way.
+* [terraflux](https://github.com/sacridini/terraflux-py) - Python library for landscape ecology with a C++ core: habitat patterns, landscape metrics, connectivity, conservation planning, species distributions and land change, validated against the reference tools.
 * [TerraTiff](https://github.com/Hejarshahabi/TerraTiff) - A lightweight, GDAL-free Python package for reading, writing, resampling, and masking GeoTIFF raster files using Numpy.
 * [thunder](https://github.com/thunder-project/thunder) - Thunder is an ecosystem of tools for the analysis of image and time series data in Python.
 * [Tobler](https://github.com/pysal/tobler) - Tobler is a python package for areal interpolation, dasymetric mapping, and change of support.
@@ -1519,6 +1522,7 @@ with GNSS (global navigation satellite system).
 * [rust-geo-booleanop](https://github.com/21re/rust-geo-booleanop) - Rust implementation of the Martinez-Rueda Polygon Clipping Algorithm.
 * [rust_road_router](https://github.com/kit-algo/rust_road_router) - Rust routing framework and toolkit.
 * [rusterize](https://github.com/ttrotto/rusterize) - High performance rasterization tool for python built in Rust.
+* [RustGIS](https://github.com/opengeos/RustGIS) - Fast, free and open-source GIS in pure Rust, native on Windows, macOS and Linux and in the browser through WebAssembly, with scriptable commands and plugins.
 * [rustworkx](https://github.com/Qiskit/rustworkx) - A high-performance, general-purpose graph library for Python, written in Rust.
 * [s2-pmtiles](https://github.com/Open-S2/s2-pmtiles) - Read/Write PMTiles V3.0 as well as S2PMTiles V1.0
 * [Sailor](https://github.com/Yatekii/sailor) - A sailing navigation application.
@@ -1537,6 +1541,7 @@ with GNSS (global navigation satellite system).
 * [startin](https://github.com/hugoledoux/startin) - A Delaunay triangulator for processing TINs.
 * [static-bushes](https://github.com/apendleton/static-bushes) - Port of the Flatbush and KDBush JS libraries to Rust.
 * [t-rex](https://github.com/t-rex-tileserver/t-rex) - Vector tile server specialized on publishing MVT tiles from your own data.
+* [terrio](https://github.com/opengeos/terrio) - Pure-Rust geospatial raster, vector and point cloud I/O that reads, writes, converts and reprojects common formats without C dependencies, following GDAL's commands and options.
 * [The Roaring Landmask](https://github.com/gauteh/roaring-landmask) - A fast and memory-limited landmask based on GSHHG for determing whether a point on Earth is on land or in the ocean.
 * [tile-grid](https://crates.io/crates/tile-grid) - Library for map tile grid calculations.
 * [tilejson](https://github.com/georust/tilejson) - tilejson is a crate for serializing/deserializing the TileJSON format.
