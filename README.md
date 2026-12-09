@@ -383,23 +383,36 @@ with GNSS (global navigation satellite system).
 * [bfast](https://github.com/bfast2/bfast) - R package that detects and characterizes abrupt changes in the trend and seasonal components of time series, such as satellite image time series.
 * [CCDC](https://github.com/GERSL/CCDC) - Algorithm developed for Continuous Change Detection and Classification (CCDC) of land cover using all available Landsat data.
 * [CoastSat](https://github.com/kvos/CoastSat) - CoastSat is an open-source software toolkit written in Python that enables users to obtain time-series of shoreline position at any coastline worldwide from 30+ years (and growing) of publicly available satellite imagery.
+* [CODED](https://github.com/bullocke/coded) - Continuous Degradation Detection: maps forest degradation and deforestation from Landsat time series on Google Earth Engine.
 * [COLD](https://github.com/GERSL/COLD) - Algorithm for COntinuous monitoring of Land Disturbance (COLD) using Landsat time series.
 * [CometTS](https://github.com/CosmiQ/CometTS) - Comet Time Series Toolset for working with a time-series of remote sensing imagery and user defined polygons.
 * [dtwSat](https://github.com/vwmaus/dtwSat) - Time-Weighted Dynamic Time Warping for satellite image time series analysis.
 * [ee-rgb-timeseries](https://github.com/jdbcode/ee-rgb-timeseries) - Earth Engine JS module to color time series chart points as stretched 3-band RGB.
+* [FORCE](https://github.com/davidfrantz/force) - Framework for Operational Radiometric Correction for Environmental monitoring: Landsat and Sentinel-2 processing to analysis-ready data cubes, with time series analysis, spectral-temporal metrics and land surface phenology.
+* [gee-ccdc-tools](https://github.com/parevalo/gee-ccdc-tools) - Tools and Earth Engine apps to inspect and use the outputs of the CCDC algorithm.
+* [Janus](https://github.com/sacridini/janus) - Desktop program to explore, analyse and validate raster time series and data cubes: change detection (LandTrendr, CCDC, BFAST and more), deep learning classification and sample-based accuracy assessment.
 * [landsat-extract-gee](https://github.com/loicdtx/landsat-extract-gee) - Get Landsat surface reflectance time-series from google earth engine.
 * [LandsatTS](https://github.com/logan-berner/LandsatTS) - An R package to facilitate retrieval, cleaning, cross-calibration, and phenological modeling of Landsat time-series data.
 * [LandTrendr (LT-GEE)](https://github.com/eMapR/LT-GEE) - Google Earth Engine implementation of LandTrendr (Landsat-based Detection of Trends in Disturbance and Recovery), a spectral-temporal segmentation algorithm that maps disturbance and recovery.
 * [LT-ChangeDB](https://github.com/eMapR/LT-ChangeDB) - Scripts to extract spectral change information from LandTrendr data to a geodatabase.
+* [nrt](https://github.com/ec-jrc/nrt) - Python package from the JRC for near real-time monitoring of disturbances on satellite image time series.
 * [phenofit](https://github.com/eco-hydro/phenofit) - A state-of-the-art Vegetation Phenology extraction package.
+* [PhenoloPy](https://github.com/lewistrotter/PhenoloPy) - Python tool that extracts vegetation phenology metrics, such as start, peak and end of season, from satellite time series.
 * [phenopix](https://cran.r-project.org/web/packages/phenopix/index.html) - A collection of functions to process digital images, depict greenness index trajectories and extract relevant phenological stages.
 * [Presto](https://github.com/nasaharvest/presto) - Lightweight, Pre-trained Transformers for Remote Sensing Timeseries.
+* [PSE-TAE](https://github.com/VSainteuf/pytorch-psetae) - PyTorch implementation of the Pixel-Set Encoder and Temporal Attention Encoder for satellite image time series classification.
+* [pyxccd](https://github.com/Remote-Sensing-of-Land-Resource-Lab/pyxccd) - Python library for continuous change detection with a C core: COLD and the near real-time S-CCD algorithm.
+* [Rbeast](https://github.com/zhaokg/Rbeast) - Bayesian change point detection and time series decomposition (BEAST) for R, Python and MATLAB.
 * [rHarmonics](https://github.com/MBalthasar/rHarmonics/) - R package for harmonic modelling of time-series data.
 * [rtsVis](https://github.com/JohMast/rtsVis) - A lightweight R package to visualize large raster time series, building on a fast temporal interpolation core.
 * [sankee](https://github.com/aazuspan/sankee) - Visualize classified time series data with interactive Sankey plots in Google Earth Engine.
 * [sits](https://github.com/e-sensing/sits) - Satellite image time series package for R.
-* [Temporal Convolutional Neural Network](https://github.com/charlotte-pel/temporalCNN) - Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series.
+* [TempCNN](https://github.com/charlotte-pel/temporalCNN) - Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series.
+* [TESSERA](https://github.com/ucam-eo/tessera) - Foundation model that turns Sentinel-1 and Sentinel-2 time series into per-pixel embeddings for mapping and classification.
 * [TIMESAT](https://web.nateko.lu.se/timesat/timesat.asp?cat=0) - TIMESAT is a software package for analysing time-series of satellite sensor data.
+* [TSViT](https://github.com/michaeltrs/DeepSatModels) - Temporo-Spatial Vision Transformer for satellite image time series segmentation and classification, with other deep learning models for remote sensing.
+* [U-TAE](https://github.com/VSainteuf/utae-paps) - PyTorch implementation of U-TAE and PaPs for semantic and panoptic segmentation of satellite image time series, including the L-TAE temporal encoder.
+* [Zeit](https://github.com/sacridini/zeit-cdts) - Python library with a Rust core for change detection and time series analysis of Earth observation data cubes: CCDC, LandTrendr, BFAST, TWDTW, phenology and more.
 
 ## Libraries
 
@@ -1096,6 +1109,7 @@ with GNSS (global navigation satellite system).
 * [xeo](https://github.com/awesome-spectral-indices/xeo) - Awesome Earth Observation Instruments in Python.
 * [xyzservices](https://github.com/geopandas/xyzservices) - A unified source of XYZ tile providers in Python.
 * [YATSM](https://github.com/ceholden/yatsm) - Yet Another Timeseries Model (YATSM) is a Python package for utilizing a collection of timeseries algorithms and methods designed to monitor the land surface using remotely sensed imagery.
+* [Zeit](https://github.com/sacridini/zeit-cdts) - Python library with a Rust core for change detection and time series analysis of Earth observation data cubes: CCDC, LandTrendr, BFAST, TWDTW, phenology and more.
 
 ## PHP
 
@@ -1440,6 +1454,7 @@ with GNSS (global navigation satellite system).
 * [intersect2d](https://github.com/eadf/intersect2d.rs) - Line intersection sweep-line algorithm.
 * [iOverlay](https://github.com/iShape-Rust/iOverlay) - Boolean Operations for 2D Polygons: Supports intersection, union, difference, xor, and self-intersections for all polygon varieties.
 * [iTriangle](https://github.com/iShape-Rust/iTriangle) - A fast, stable, and robust 2d triangulation library.
+* [Janus](https://github.com/sacridini/janus) - Desktop program to explore, analyse and validate raster time series and data cubes: change detection (LandTrendr, CCDC, BFAST and more), deep learning classification and sample-based accuracy assessment.
 * [jord](https://github.com/ofmooseandmen/jord-rs) - Geographical Position Calculations (spherical + ellipsoidal models and local frames).
 * [Karttapullautin](https://github.com/karttapullautin/karttapullautin) - A fast and accurate map generator from classified LiDAR data.
 * [kdbush](https://github.com/pka/rust-kdbush) - A Rust port of kdbush, a fast static spatial index for 2D points.
