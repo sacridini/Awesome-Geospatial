@@ -403,6 +403,7 @@ with GNSS (global navigation satellite system).
 * [PSE-TAE](https://github.com/VSainteuf/pytorch-psetae) - PyTorch implementation of the Pixel-Set Encoder and Temporal Attention Encoder for satellite image time series classification.
 * [pyxccd](https://github.com/Remote-Sensing-of-Land-Resource-Lab/pyxccd) - Python library for continuous change detection with a C core: COLD and the near real-time S-CCD algorithm.
 * [Rbeast](https://github.com/zhaokg/Rbeast) - Bayesian change point detection and time series decomposition (BEAST) for R, Python and MATLAB.
+* [remotePARTS](https://github.com/morrowcj/remotePARTS) - R package that tests map-scale hypotheses about trends in large remote sensing time series with partitioned spatio-temporal autoregression (PARTS).
 * [rHarmonics](https://github.com/MBalthasar/rHarmonics/) - R package for harmonic modelling of time-series data.
 * [rtsVis](https://github.com/JohMast/rtsVis) - A lightweight R package to visualize large raster time series, building on a fast temporal interpolation core.
 * [sankee](https://github.com/aazuspan/sankee) - Visualize classified time series data with interactive Sankey plots in Google Earth Engine.
