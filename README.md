@@ -1781,6 +1781,7 @@ for geospatial and tabular data.
 * [Satellite Optical Sensor Calculator](https://opticalsatellitetools.space/) - A calculator that simplifies complex satellite sensor design by providing approximate calculations for optical parameters.
 * [StoryRoute](https://storyroute.netlify.app) - Free web application that applies large language models to geospatial context to generate immersive, location-aware travel narratives.
 * [TileMill](https://tilemill-project.github.io/tilemill/) - TileMill is a modern map design studio powered by Node.js and Mapnik.
+* [TracePoint](https://github.com/kluter/TracePoint) - Open-source browser tool that determines the camera position of a photo by matching landmarks in it to a map and intersecting the resulting bearings. Exports to KML and GeoJSON.
 * [veins](https://github.com/sommer/veins) - Open source vehicular network simulation framework.
 * [Waystones](https://github.com/waystones-nexus/waystones) - Open-source visual data modeler that turns geospatial data models into self-hostable, OGC standards-based web services, packaged as deployment kits.
 * [WEPANET](https://github.com/KIOS-Research/WEPANET) - An open-source, web-based tool for modeling and simulating water distribution networks using EPANET and EPANET-MSX.
