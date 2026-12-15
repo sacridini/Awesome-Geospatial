@@ -626,6 +626,7 @@ with GNSS (global navigation satellite system).
 * [TorchGeo](https://github.com/torchgeo/torchgeo) - TorchGeo is a PyTorch domain library, similar to torchvision, that provides datasets, transforms, samplers, and pre-trained models specific to geospatial data.
 * [TorchSat](https://github.com/sshuair/torchsat) - TorchSat is an open-source PyTorch framework for satellite imagery analysis.
 * [tsl](https://github.com/TorchSpatiotemporal/tsl) - PyTorch library for processing spatiotemporal data.
+* [YOLF](https://github.com/auraflaa/yolf) - Training-free adaptive small-object detection for high-resolution satellite, aerial, and drone imagery (global discovery, coverage grid, targeted zoom crops, and geometry-aware fusion).
 
 ### Segment Anything and GIS Plugins
 
