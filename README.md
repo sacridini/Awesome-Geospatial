@@ -625,6 +625,7 @@ with GNSS (global navigation satellite system).
 * [Solaris](https://github.com/cosmiq/solaris) - CosmiQ Works Geospatial Machine Learning Analysis Toolkit.
 * [TorchGeo](https://github.com/torchgeo/torchgeo) - TorchGeo is a PyTorch domain library, similar to torchvision, that provides datasets, transforms, samplers, and pre-trained models specific to geospatial data.
 * [TorchSat](https://github.com/sshuair/torchsat) - TorchSat is an open-source PyTorch framework for satellite imagery analysis.
+* [TrajDL](https://github.com/Spatial-Temporal-Data-Mining/TrajDL) - Python toolkit for deep learning on trajectories: model implementations and reproduction scripts for trajectory data mining.
 * [tsl](https://github.com/TorchSpatiotemporal/tsl) - PyTorch library for processing spatiotemporal data.
 
 ### Segment Anything and GIS Plugins
