@@ -1640,6 +1640,7 @@ with GNSS (global navigation satellite system).
 * [t-rex](https://github.com/t-rex-tileserver/t-rex) - Vector tile server specialized on publishing MVT tiles from your own data.
 * [terrio](https://github.com/opengeos/terrio) - Pure-Rust geospatial raster, vector and point cloud I/O that reads, writes, converts and reprojects common formats without C dependencies, following GDAL's commands and options.
 * [The Roaring Landmask](https://github.com/gauteh/roaring-landmask) - A fast and memory-limited landmask based on GSHHG for determing whether a point on Earth is on land or in the ocean.
+* [traj-dist-rs](https://github.com/Davidham3/traj-dist-rs) - Trajectory distance measures (SSPD, DTW, Hausdorff, LCSS, EDR, ERP, Frechet) in Rust, with euclidean and spherical variants, batch pairwise matrices and Python bindings.
 * [tile-grid](https://crates.io/crates/tile-grid) - Library for map tile grid calculations.
 * [tilejson](https://github.com/georust/tilejson) - tilejson is a crate for serializing/deserializing the TileJSON format.
 * [tileserver-rs](https://github.com/vinayakkulkarni/tileserver-rs) - Tile server for vector tiles (PMTiles, MBTiles, PostGIS), raster tiles (COG, DEM, STAC) and maps rendered on the server with MapLibre Native. It also has OGC API Features and an optional MCP server.
