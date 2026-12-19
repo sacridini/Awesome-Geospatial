@@ -332,6 +332,7 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
 * [3dfier](https://github.com/tudelft3d/3dfier) - The open-source tool for creation of 3D models.
 * [ArcGIS Earth](http://www.esri.com/software/arcgis-earth) - Display data, sketch placemarks, measure distances and areas, and add annotations at any part of the world
 * [CityEngine](https://www.esri.com/en-us/arcgis/products/arcgis-cityengine/overview) - Transform 2D GIS Data into Smart 3D City Models
+* [EarthBrowser](https://earthbrowser.com/) - Interactive 3D globe for Web, macOS, and iOS with live weather radar, lightning, hurricanes, earthquakes, wildfires, airports, tides, satellites, aurora, topographic maps, and embeddable widgets.
 * [erzberg](https://github.com/sorny/erzberg) - MIT-licensed browser tool that turns GeoTIFFs and DEMs into topographic line art in 41 draw modes, with OpenStreetMap overlays and SVG, STL and PNG export.
 * [Google Earth](http://earth.google.com/) - Bringing a earth view for global mapping
 * [Lookout](https://github.com/ExtremeAI-Labs/lookout) - Self-hosted 3D situational-awareness console on a CesiumJS globe: live aircraft, ships, satellites, earthquakes and public cameras, MIT licensed.
