@@ -1028,6 +1028,7 @@ with GNSS (global navigation satellite system).
 * [aiocogeo](https://github.com/geospatial-jeff/aiocogeo) - Read Cloud Optimized GeoTiffs without GDAL.
 * [Alpha Shape Toolbox](https://github.com/bellockk/alphashape) - Toolbox for constructing alpha shapes.
 * [AnaFlow](https://github.com/GeoStat-Framework/AnaFlow) - A python-package containing analytical solutions for the groundwater flow equation.
+* [AquaScope](https://github.com/Rekin226/aquascope) - Python package and browser explorer for river discharge and water data from 39 data sources in one schema, with flood frequency analysis and exports to HEC-RAS, HEC-HMS, SWMM and MODFLOW 6.
 * [ArcGIS Python API](https://developers.arcgis.com/python/) - ArcGIS API for Python is a Python library for working with maps and geospatial data, powered by web GIS.
 * [autoRIFT](https://github.com/nasa-jpl/autoRIFT) - Python module of a fast and intelligent algorithm for finding the pixel displacement between two images.
 * [Azure Planetary Computer](https://pypi.org/project/azure-planetarycomputer/1.0.0/) - Provides programmatic access to Microsoft Planetary Computer Pro, a geospatial data management service built on Azure's hyperscale infrastructure.
