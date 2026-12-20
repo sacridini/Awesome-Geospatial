@@ -666,6 +666,7 @@ with GNSS (global navigation satellite system).
 ## Agent Skills
 
 * [geoai-skills](https://github.com/muend/geoai-skills) - Vendor-neutral Agent Skills (SKILL.md) that make an AI coding agent check coordinate reference systems, spatial validation, comparability and uncertainty before a result becomes a claim. Works with Claude Code, Codex, Cursor and GitHub Copilot; ships a paired evaluation against a skills-disabled control arm, including the quality gate it fails.
+* [openmapstack](https://github.com/jaakla/openmapstack-skills) - Agent Skills for geospatial work with open source software and open data: data discovery, spatial SQL, and reproducible, testable analysis projects. Guides an agent from source discovery through a rerunnable analysis to an interactive web dashboard and a QGIS project.
 
 ## C
 
