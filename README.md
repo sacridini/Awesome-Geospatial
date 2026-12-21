@@ -895,6 +895,7 @@ with GNSS (global navigation satellite system).
 * [leaflet](http://leafletjs.com/) - Open-Source JavaScript Library for Mobile-Friendly Interactive Maps.
 * [leaflet TimeDimension](https://github.com/socib/Leaflet.TimeDimension) - Add time dimension capabilities on a Leaflet map.
 * [leaflet-elevation](https://github.com/Raruto/leaflet-elevation) - Leaflet plugin that allows to add elevation profiles using d3js
+* [leaflet-geosearch](https://github.com/smeijer/leaflet-geosearch) - Address search control for Leaflet, with geocoding providers for OpenStreetMap, Photon, Esri, Google and more.
 * [leaflet-providers](https://github.com/leaflet-extras/leaflet-providers) - An extension to Leaflet that contains configurations for various free tile providers.
 * [Loam](https://github.com/azavea/loam) - Javascript wrapper for GDAL in the browser.
 * [location-picker](https://github.com/cyphercodes/location-picker) - Form field web component for picking one latitude/longitude by panning a map under a fixed pin (OpenStreetMap, Google Maps or MapLibre).
