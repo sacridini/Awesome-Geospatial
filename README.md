@@ -899,6 +899,7 @@ with GNSS (global navigation satellite system).
 * [Loam](https://github.com/azavea/loam) - Javascript wrapper for GDAL in the browser.
 * [location-picker](https://github.com/cyphercodes/location-picker) - Form field web component for picking one latitude/longitude by panning a map under a fixed pin (OpenStreetMap, Google Maps or MapLibre).
 * [LuciadRIA](https://www.octave.com/products/geospatial-intelligence/alto/alto-browser) - A JavaScript library for 3D globes and maps, with support for military symbology and desktop-like performance
+* [Mailwoman](https://github.com/sister-software/mailwoman) - Neural postal-address parser and geocoder for Node.js and the browser using a SQLite Who's On First gazetteer, with OGC API and Nominatim/Photon-compatible HTTP servers.
 * [mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw) - Draw tools for mapbox-gl-js.
 * [mapboxgl-powerbi](https://github.com/mapbox/mapboxgl-powerbi) - Mapbox GL PowerBI custom visual.
 * [mapshaper-proj](https://github.com/mbloch/mapshaper-proj) - A JavaScript port of the Proj.4 map projection library.
