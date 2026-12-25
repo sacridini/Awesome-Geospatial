@@ -1848,6 +1848,7 @@ for geospatial and tabular data.
 * [GBIF](https://www.gbif.org/) - Open access to biodiversity data.
 * [Global Climate Monitor](https://kerdoc.cica.es/) - Global open climate data.
 * [Sunshine Atlas](https://sunshineatlas.com/data/) - Open dataset (CC BY 4.0, DOI) of monthly sunshine hours, temperature, rainfall and sea-surface-temperature climate normals for 3,833 destinations worldwide; interactive globe, mirrored on GitHub, Zenodo, Hugging Face and Kaggle.
+* [WorldTensor](https://github.com/crp94/worldtensor-pipeline) - Global dataset of 757 environmental and socioeconomic variables on a 0.25° annual grid, distributed as NetCDF and GeoZarr under CC BY 4.0.
 * [ZipCheckup](https://github.com/artakulov/us-water-quality-data) - Free ZIP-level environmental safety data platform covering water quality, air quality, PFAS, radon, lead, flood risk and 11 more verticals across 42K US ZIP codes. Public API, CC BY 4.0.
 
 ### Machine Learning Datasets
