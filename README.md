@@ -640,6 +640,7 @@ with GNSS (global navigation satellite system).
 * [AirNet](https://github.com/mathildor/TF-SegNet) - SegNet-like network implemented in TensorFlow to use for segmenting aerial images.
 * [DeepForest](https://github.com/weecology/DeepForest) - Python Package for Tree Crown Detection in Airborne RGB imagery.
 * [Hyperspectral](https://github.com/KGPML/Hyperspectral) - Deep Learning for Land-cover Classification in Hyperspectral Images.
+* [OroFlow-3km](https://github.com/Divi19/Oro_Flow) - Lightweight (73.3M) pure-PyTorch terrain-aware Residual Rectified Flow for 25 km ERA5 to 3 km HRRR weather downscaling (Apache-2.0, on PyPI and Hugging Face).
 * [sentinel-tree-cover](https://github.com/wri/sentinel-tree-cover) - Image segmentations of trees outside forest.
 * [SIMRDWN](https://github.com/avanetten/simrdwn) - The Satellite Imagery Multiscale Rapid Detection with Windowed Networks (SIMRDWN) codebase combines some of the leading object detection algorithms into a unified framework designed to detect objects both large and small in overhead imagery.
 * [srcnn](https://github.com/WarrenGreen/srcnn) - Super Resolution for Satellite Imagery.
@@ -1855,6 +1856,7 @@ for geospatial and tabular data.
 * [AIforEarthDataSets](https://github.com/microsoft/AIforEarthDataSets) - Notebooks and documentation for AI-for-Earth-managed datasets on Azure Open Datasets.
 * [Callisto Generated Datasets](https://github.com/Agri-Hub/Callisto-Dataset-Collection) - A list of datasets aiming to enable Artificial Intelligence applications that use Copernicus data.
 * [Cityscapes Dataset](https://www.cityscapes-dataset.com/) -  large-scale dataset that contains a diverse set of stereo video sequences recorded in street scenes from 50 different cities, with high quality pixel-level annotations of 5 000 frames in addition to a larger set of 20 000 weakly annotated frames.
+* [OroFlow-ERA5-HRRR-3km](https://huggingface.co/datasets/Divi19/oroflow-era5-hrrr-3km) - 5-year (2021–2025) paired 25 km ARCO-ERA5 and 3 km NOAA HRRRv4 weather downscaling dataset with 3 km topography across 4 US regimes (CC-BY-4.0).
 * [RoadDetections](https://github.com/microsoft/RoadDetections) - Road detections from Microsoft Maps aerial imagery.
 
 
